@@ -33,8 +33,11 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: SPA fallback for GitHub Pages
-        run: cp dist/index.html dist/404.html
+      - name: Static entry points and SPA fallback for GitHub Pages
+        run: |
+          cp dist/index.html dist/404.html
+          mkdir -p dist/projects
+          cp dist/index.html dist/projects/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

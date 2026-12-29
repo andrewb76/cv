@@ -59,7 +59,7 @@ npm run preview  # предпросмотр сборки на /cv/
 
 ## Деплой
 
-GitHub Actions (`.github/workflows/deploy.yml`) собирает сайт при пуше в `master` и публикует `dist/` в GitHub Pages. Для history-роутинга `dist/index.html` копируется в `dist/404.html`, поэтому прямые ссылки вида `/cv/projects` работают и после перезагрузки страницы.
+GitHub Actions (`.github/workflows/deploy.yml`) собирает сайт при пуше в `master` и публикует `dist/` в GitHub Pages. Для history-роутинга `dist/index.html` копируется в `dist/projects/index.html` (прямой адрес `/cv/projects` отдаётся с кодом 200) и в `dist/404.html` (fallback для остальных путей).
 
 ## Ветки
 
