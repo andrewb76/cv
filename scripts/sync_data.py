@@ -570,8 +570,8 @@ def main():
             "telegramLabel": "t.me/andrewb76",
             "github": contacts.get("github"),
             "githubLabel": "github.com/andrewb76",
-            "website": "https://andrewb76.github.io/cv/",
-            "portfolio": "https://andrewb76.github.io/cv/#/projects",
+            "website": contacts.get("website") or "https://andrewb76.github.io/cv/",
+            "portfolio": contacts.get("portfolio") or "https://andrewb76.github.io/cv/projects",
             "download": "cv/Butov_Andrey_CV_2026_ru.pdf",
         },
         "languages": [
