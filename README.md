@@ -1,118 +1,71 @@
+# Андрей Бутов — портфолио и резюме
 
-# Simple Vue App for hosting personal CV page
+Сайт-портфолио Backend Team Lead / Senior Backend Engineer: резюме с переключателем RU/EN и интерактивный «Атлас проектов» — 48 проектов с 1994 года с фильтрами по годам и облаком технологий.
 
-## buttons
+**Live:** https://andrewb76.github.io/cv/
+**Атлас проектов:** https://andrewb76.github.io/cv/projects
 
-### ready
+## Стек
 
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/andrewb76/cv/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/andrewb76/cv/?branch=master)
-[![Build Status](https://scrutinizer-ci.com/g/andrewb76/cv/badges/build.png?b=master)](https://scrutinizer-ci.com/g/andrewb76/cv/build-status/master)
+- Vite + Vue 3 + TypeScript + vue-router
+- `d3-cloud` для облака технологий
+- Чистый CSS с CSS-переменными, шрифт Raleway (локально)
+- Генерация данных из YAML-снимка (`scripts/sync_data.py`)
 
-[![System Status](https://img.shields.io/pingpong/status/sp_d84e88bad9b74d83878e0b498ef2fa4b)](https://butov.pingpong.host/)
-[![System Uptime](https://img.shields.io/pingpong/uptime/sp_d84e88bad9b74d83878e0b498ef2fa4b)](https://butov.pingpong.host/)
+## Структура
 
-[![Known Vulnerabilities](https://snyk.io/test/github/andrewb76/cv/badge.svg)](https://snyk.io/test/github/andrewb76/cv)
-
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=bugs)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=andrewb76_cv&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=andrewb76_cv)
-
-[![Code Climate issues](https://img.shields.io/codeclimate/issues/andrewb76/cv)](https://codeclimate.com/github/andrewb76/cv/issues)
-[![Code Climate technical debt](https://img.shields.io/codeclimate/tech-debt/andrewb76/cv)](https://codeclimate.com/github/andrewb76/cv/issues)
-[![Code Climate maintainability](https://badges.hiptest.com:/codeclimate/maintainability/andrewb76/cv)](https://codeclimate.com/github/andrewb76/cv/issues)
-[![Maintainability](https://api.codeclimate.com/v1/badges/0c8ff6ee0e0903d3f081/maintainability)](https://codeclimate.com/github/andrewb76/cv/maintainability)
-
-[![CodeFactor](https://www.codefactor.io/repository/github/andrewb76/cv/badge)](https://www.codefactor.io/repository/github/andrewb76/cv)
-[![CodeFactor Grade](https://img.shields.io/codefactor/grade/github/andrewb76/cv/master)](https://www.codefactor.io/repository/github/andrewb76/cv/master)
-
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/6672/badge)](https://bestpractices.coreinfrastructure.org/projects/6672)
-[![CII Best Practices Tiered Percentage](https://img.shields.io/cii/percentage/6672)](https://bestpractices.coreinfrastructure.org/en/projects/6672)
-![CII Best Practices Level](https://img.shields.io/cii/level/6672)
-![CII Best Practices Summary](https://img.shields.io/cii/summary/6672)
-
-![W3C Validation](https://badges.hiptest.com:/w3c-validation/html?targetUrl=https%3A%2F%2Fbutov.online)
-![GitHub language count](https://img.shields.io/github/languages/count/andrewb76/cv)
-
-
-### Integrations
---------------------------------------
-- https://sonarcloud.io/project/overview?id=andrewb76_cv
-- https://uptimerobot.com/dashboard.php#793043159
-- https://codeclimate.com/github/andrewb76/cv
-- https://www.codefactor.io/repository/github/andrewb76/cv
-- https://scrutinizer-ci.com/g/andrewb76/cv/?branch=master
-- https://butov.pingpong.host/
-- https://snyk.io/test/github/andrewb76/cv
---------------------------------------
-
-## 😂 Here is a random joke that'll make you laugh!
-![Jokes Card](https://readme-jokes.vercel.app/api)
-
-## CLI
-
-
-### Project setup
-
-```bash
-yarn
+```
+content/              снимок данных профиля (profile.yaml, projects.yaml, media.yaml)
+  profile.yaml        копия profile/base/profile.yaml
+  projects.yaml       копия profile/base/projects.yaml
+  media.yaml          скриншоты, флаги, короткие названия, избранные проекты
+public/
+  cv/                 PDF-резюме для скачивания
+  img/avatar.jpg      аватар
+  img/cert/           сертификаты
+  img/icons/          иконки технологий (SVG)
+  img/screens/        скриншоты проектов
+scripts/sync_data.py  сборка src/data/site.json из content/*.yaml
+src/
+  data/site.json      сгенерированные данные (коммитятся)
+  views/CvView.vue    главная страница: резюме
+  views/ProjectsView.vue  атлас проектов
+  components/         карточки проектов, модалки, облако технологий
+  i18n.ts             переключение RU/EN
+  style.css           стили
 ```
 
-### Compiles and hot-reloads for development
+## Локальный запуск
 
-```bash
-npm run serve
+Требуется Node.js 20+ и Python 3 с PyYAML (для обновления данных).
+
+```sh
+npm install
+npm run sync     # пересобрать src/data/site.json из content/*.yaml
+npm run dev      # http://localhost:5173/cv/
+npm run build    # продакшен-сборка в dist/
+npm run preview  # предпросмотр сборки на /cv/
 ```
 
-### Compiles and minifies for production
+## Данные
 
-```bash
-npm run build
-```
+Единственный источник фактов — `profile/base/` в рабочем пространстве:
 
-### Lints and fixes files
+1. Скопировать актуальные `profile.yaml` и `projects.yaml` в `content/`.
+2. При необходимости поправить `content/media.yaml` (скриншоты/флаги/избранное).
+3. Выполнить `npm run sync` — скрипт соберёт `src/data/site.json`.
 
-```bash
-npm run lint
-npx mega-linter-runner --flavor salesforce -e 'ENABLE=,DOCKERFILE,MARKDOWN,YAML' -e 'SHOW_ELAPSED_TIME=true'
-```
+`sync_data.py` не публикует служебные заметки из рабочей базы (`уточнить…`, `восстановить описание…`) и объединяет дублирующиеся записи опыта (OUP / «Агровнедрение»).
 
-### SNYK check dependencies and generate html report file
+## Деплой
 
-```bash
-npx snyk test --json > reports/snyk_results && npx snyk-to-html -i reports/snyk_results.json -o reports/snyk_results.html -s
-```
+GitHub Actions (`.github/workflows/deploy.yml`) собирает сайт при пуше в `master` и публикует `dist/` в GitHub Pages. Для history-роутинга `dist/index.html` копируется в `dist/404.html`, поэтому прямые ссылки вида `/cv/projects` работают и после перезагрузки страницы.
 
-## BDD configured cypress for e2e tests
-No longer do your business, development and testing teams need to translate each others requirements and reports into something else to do their job. This natural language, behavior-driven development (BDD) library exists to simplify the documenting of requirements and the testing of your API's.
-Gherkin Syntax https://cucumber.io/docs/gherkin/
+## Ветки
 
-### How's it Work?
-In most environments, contributors - which include Product Owners, Subject Matter Experts, Architects, Solution Owner/Architects, Tech/Team Leads, and more - create scenarios which are added to feature files. In most cases these are added to existing project repositories (or newly created ones).
-The developer then reviews the requirements (or acceptance criteria) and creates functionality to support, while running those scnearios as as tests with every change to confirm that there's been no regressions and that the feature is functionally complete.
+- `master` — актуальная версия на Vite + Vue 3 + TypeScript.
+- `legacy-v1` — прежняя версия на Vue CLI (сохранена без изменений).
 
-![The BDD + TDD Workflow](./public/docs/bdd+tdd.png "BDD + TDD Workflow")
+## Лицензия
 
-Example
-```gherkin
-    Given I am a JSON API consumer
-      And I am executing test "RSJ2"
-     When I request GET "/json/users"
-     Then I should get a status code of 200
-      And the response value of "users[0].email" should equal "Sincere@april.biz"
-      And the response value of "users[0].address.city" should not equal "Boston"
-```
-
-Run tests locally
-```bash
-npx cypress run
-```
-
-### Customize configuration
-
-See [Configuration Reference](https://cli.vuejs.org/config/).
+MIT (см. `LICENSE`).

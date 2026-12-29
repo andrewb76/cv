@@ -1,0 +1,293 @@
+projects:
+  mz_chernobyl:
+    short: Chernobyl
+    country: ua
+    screens:
+    - mz_chernobyl.png
+    featured: true
+  mz_gl_book:
+    short: Menu Calc
+    country: ua
+    screens:
+    - mz_chernobyl.png
+    featured: false
+  ed_tnu:
+    short: TNU
+    country: ua
+    screens:
+    - ed_tnu.png
+    featured: false
+  oup_1c:
+    short: OUP Ukraine
+    country: en
+    screens:
+    - 1c.png
+    featured: false
+  1c_ozenbash:
+    short: 1C Ozenbash
+    country: ru
+    screens:
+    - 1c.png
+    featured: false
+  sn_traffic_control:
+    short: TraficControl
+    country: ua
+    screens:
+    - sn_traffic_control.png
+    featured: false
+  1c_victoria_vita:
+    short: 1C VictoriaVita
+    country: ru
+    screens:
+    - 1c.png
+    featured: false
+  1c_pioner:
+    short: 1C Pioneer
+    country: ua
+    screens:
+    - 1c.png
+    featured: false
+  1c_palas:
+    short: 1C Palas
+    country: ua
+    screens:
+    - 1c.png
+    featured: false
+  1c_B&G:
+    short: 1C B&G
+    country: ua
+    screens:
+    - 1c.png
+    featured: false
+  1c_aviatur:
+    short: 1C Aviatur
+    country: ua
+    screens:
+    - 1c.png
+    featured: false
+  fr_massandra:
+    short: Massandra market
+    country: ru
+    screens:
+    - fr_massandra.png
+    featured: true
+  1c_koktebel:
+    short: 1C Koktebel
+    country: ua
+    screens:
+    - 1c_koktebel.png
+    featured: false
+  nv_link_trade:
+    short: Link Trade
+    country: ua
+    screens:
+    - nv_link_trade.png
+    featured: false
+  nv_seotop:
+    short: SEO TOP
+    country: ua
+    screens:
+    - nv_seotop.png
+    featured: false
+  nv_forumok:
+    short: Forumok
+    country: ua
+    screens:
+    - nv_forumok.png
+    featured: true
+  nv_video preview_builder:
+    short: Video tools
+    country: ua
+    screens:
+    - nv_video_preview_builder.png
+    featured: false
+  nv_bot_detector:
+    short: TrafficQuality
+    country: ua
+    screens:
+    - nv_anti_bot.png
+    featured: false
+  am_frankfurt:
+    short: Parking API
+    country: dm
+    screens:
+    - am_frankfurt.png
+    featured: false
+  sf_bstow:
+    short: Bstow
+    country: us
+    screens:
+    - sf_bstow.png
+    featured: true
+  sf_int_aggregation:
+    short: Profitability
+    country: us
+    screens:
+    - sf_profitability.png
+    featured: true
+  sf_frogio:
+    short: Frogio
+    country: us
+    screens:
+    - sf_frogio.png
+    featured: false
+  sf_american_certified:
+    short: American Certified
+    country: us
+    screens:
+    - sf_americancertified.png
+    featured: false
+  sf_safetytag:
+    short: Safetytag
+    country: us
+    screens:
+    - sf_safetytag.png
+    featured: true
+  sf_maeus:
+    short: Maeus
+    country: us
+    screens:
+    - sf_maeus.png
+    featured: false
+  sf_yadsa:
+    short: YADSA
+    country: us
+    screens:
+    - sf_yadsa.png
+    featured: false
+  sf_sport:
+    short: Sport Apps
+    country: us
+    screens:
+    - sf_sport_baseball.png
+    - sf_sport_basketball.png
+    - sf_sport_football.png
+    - sf_sport_hockey.png
+    featured: false
+  sf_logical_living:
+    short: Logical Living
+    country: us
+    screens:
+    - sf_logical_living.png
+    featured: false
+  sf_united_air:
+    short: UnitedAir Simulator
+    country: us
+    screens:
+    - sf_united_air.png
+    featured: true
+  sf_dlux:
+    short: Dlux
+    country: us
+    screens:
+    - sf_dlux.png
+    featured: false
+  sf_higher_next:
+    short: Higher Next
+    country: us
+    screens:
+    - sf_higher_next.png
+    featured: false
+  sf_info_wall:
+    short: Infowall
+    country: us
+    screens:
+    - sf_infowall.png
+    featured: false
+  sf_proctor_u:
+    short: ProctorU
+    country: us
+    screens:
+    - sf_proctor_u.png
+    featured: false
+  sf_spa_standard:
+    short: SPA Standard
+    country: us
+    screens:
+    - sf_spa-standard.png
+    featured: false
+  sf_spark:
+    short: Spark DSG
+    country: us
+    screens:
+    - sf_sparkdsg.png
+    featured: false
+  sf_int_redmine_plugin:
+    short: Redmine plugin
+    country: us
+    screens:
+    - sf_int_redmine_plugin.png
+    featured: false
+  bh_printer_monitor:
+    short: Printer monitor
+    country: ru
+    screens:
+    - bh_printers.png
+    featured: true
+  bh_media_morph:
+    short: Media Morph
+    country: us
+    screens:
+    - bh_media_morph.png
+    featured: true
+  bh_magicflix:
+    short: MagicFlix
+    country: us
+    screens:
+    - bh_magicflix.png
+    featured: true
+  bh_novi:
+    short: Novi
+    country: ru
+    screens:
+    - bh_novi.png
+    featured: true
+  bh_rhino:
+    short: Rhino
+    country: us
+    screens:
+    - bh_rhino.png
+    featured: true
+  bh_sirus_cams:
+    short: Hardware project
+    country: ru
+    screens:
+    - bh_sirus_cams.png
+    featured: false
+  sollers:
+    short: Tariff calculator
+    country: ru
+    screens:
+    - sollers.png
+    featured: true
+  potok:
+    short: Potok
+    country: ru
+    screens:
+    - potok.png
+    featured: true
+  cirus_greenwood:
+    short: Greenwood
+    country: ru
+    screens: []
+    featured: true
+  cirus_zammad:
+    short: Zammad / TTS
+    country: ru
+    screens: []
+    featured: true
+  cirus_avtovse:
+    short: Автовсё
+    country: ru
+    screens: []
+    featured: true
+  atlas_call_center:
+    short: Atlas Call Center
+    country: by
+    screens: []
+    featured: true
+  atlas_mvd:
+    short: Atlas МВД
+    country: by
+    screens: []
+    featured: true

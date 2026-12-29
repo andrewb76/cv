@@ -1,0 +1,3520 @@
+{
+  "meta": {
+    "built": "2026-12-29",
+    "projectsCount": 48,
+    "siteUrl": "https://andrewb76.github.io/cv/",
+    "source": "profile/base (profile.yaml, projects.yaml) + assets from github.com/andrewb76/cv"
+  },
+  "identity": {
+    "name": {
+      "ru": "Андрей Бутов",
+      "en": "Andrew Butov"
+    },
+    "fullName": {
+      "ru": "Бутов Андрей Евгеньевич",
+      "en": "Andrew Butov"
+    },
+    "location": {
+      "ru": "Симферополь",
+      "en": "Simferopol"
+    },
+    "country": {
+      "ru": "Россия",
+      "en": "Russia"
+    },
+    "remote": {
+      "ru": "удалённо",
+      "en": "remote"
+    }
+  },
+  "positioning": {
+    "headline": {
+      "ru": "Backend Team Lead / Senior Backend Engineer (Node.js · NestJS · TypeScript)",
+      "en": "Backend Team Lead / Senior Backend Engineer (Node.js · NestJS · TypeScript)"
+    },
+    "summary": {
+      "ru": "Backend Team Lead и full-stack инженер с 20+ годами коммерческой разработки (с 1994 года) и более чем 50 реализованными ИТ-проектами. Специализация: Node.js/NestJS, TypeScript, Vue, PostgreSQL/MongoDB/Elasticsearch, Docker/Kubernetes, CI/CD. Прошёл путь от 1С-разработчика и PHP-инженера до тимлида бэкенда: проектирование архитектуры, интеграции с оборудованием и внешними системами, код-ревью, наставничество, Agile/Scrum. Есть опыт автоматизации бизнес-процессов и коммуникации с нетехническими стейкхолдерами; английский — UpperIntermediate.",
+      "en": "Backend Team Lead and full-stack engineer with 20+ years of commercial software development experience (since 1994) and 50+ delivered IT projects. Specialised in Node.js/NestJS, TypeScript, Vue, PostgreSQL/MongoDB/Elasticsearch, Docker/Kubernetes and CI/CD. Grew from 1C developer and PHP engineer to backend team lead: architecture design, hardware and third-party integrations, code reviews, mentoring, Agile/Scrum. Experienced in business process automation and cross-functional communication; English — Upper Intermediate."
+    },
+    "primaryStack": [
+      "Node.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "MongoDB",
+      "Elasticsearch",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Vue"
+    ]
+  },
+  "contacts": {
+    "phone": "+7 (978) 706-9428",
+    "email": "andrew@butov.online",
+    "telegram": "https://t.me/andrewb76",
+    "telegramLabel": "t.me/andrewb76",
+    "github": "https://github.com/andrewb76",
+    "githubLabel": "github.com/andrewb76",
+    "website": "https://andrewb76.github.io/cv/",
+    "portfolio": "https://andrewb76.github.io/cv/#/projects",
+    "download": "cv/Butov_Andrey_CV_2026_ru.pdf"
+  },
+  "languages": [
+    {
+      "ru": "Русский — Native",
+      "en": "Russian — Native"
+    },
+    {
+      "ru": "Английский — UpperIntermediate",
+      "en": "English — Upper Intermediate"
+    }
+  ],
+  "ai": {
+    "summary": {
+      "ru": "Использую AI-ассистентов в разработке, ревью и автоматизации задач; внедрил LLM-модуль синтеза речи (TTS) для голосовых оповещений в системе заявок (Zammad + АТС) в продакшене; есть практическая подготовка по DeepSeek API (учебные проекты CodeSignal, 2025).",
+      "en": "I use AI assistants in development, code review and task automation; implemented a production LLM-based text-to-speech (TTS) module for voice notifications in the ticketing system (Zammad + PBX); have hands-on training with the DeepSeek API (CodeSignal learning projects, 2025)."
+    },
+    "tools": [
+      "AI-ассистенты в разработке (OpenCode и др.)"
+    ],
+    "production": [
+      "Zammad + АТС: модуль преобразования текста в речь (TTS) с использованием LLM для озвучивания оповещений на звонке абонента (Cirus)"
+    ],
+    "learningProjects": [
+      "Building a Personal Tutor Service With DeepSeek and Express (CodeSignal, 20.10.2025)",
+      "Querying and Session Management with DeepSeek and JS (CodeSignal, 24.09.2025)"
+    ]
+  },
+  "skills": [
+    {
+      "key": "languages",
+      "title": {
+        "ru": "Языки",
+        "en": "Languages"
+      },
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Bash",
+        "C/C++",
+        "Delphi",
+        "SQL"
+      ]
+    },
+    {
+      "key": "backend",
+      "title": {
+        "ru": "Backend",
+        "en": "Backend"
+      },
+      "items": [
+        "Node.js",
+        "NestJS",
+        "Express",
+        "Koa",
+        "ActionHero",
+        "Socket.io",
+        "REST",
+        "GraphQL",
+        "Apollo Server",
+        "Hasura",
+        "SOAP",
+        "Laravel",
+        "CodeIgniter",
+        "Symfony",
+        "Yii",
+        "Slim",
+        "Django",
+        "Flask",
+        "Ruby on Rails",
+        "Camunda (BPMN)"
+      ]
+    },
+    {
+      "key": "frontend",
+      "title": {
+        "ru": "Frontend",
+        "en": "Frontend"
+      },
+      "items": [
+        "Vue",
+        "React",
+        "Redux",
+        "Angular",
+        "jQuery",
+        "D3",
+        "HTML",
+        "CSS",
+        "Less",
+        "SCSS",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Pug",
+        "Handlebars",
+        "EJS",
+        "Nunjucks",
+        "Smarty",
+        "Twig",
+        "Mustache",
+        "Backbone",
+        "RxJS"
+      ]
+    },
+    {
+      "key": "databases",
+      "title": {
+        "ru": "Базы данных",
+        "en": "Databases"
+      },
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Elasticsearch",
+        "CouchDB",
+        "MSSQL",
+        "dBase"
+      ]
+    },
+    {
+      "key": "orm_and_data_tools",
+      "title": {
+        "ru": "ORM и данные",
+        "en": "ORM & data tools"
+      },
+      "items": [
+        "Sequelize",
+        "Mongoose",
+        "Knex",
+        "Objection.js",
+        "Waterline",
+        "Hasura"
+      ]
+    },
+    {
+      "key": "messaging_and_streaming",
+      "title": {
+        "ru": "Очереди и стриминг",
+        "en": "Messaging & streaming"
+      },
+      "items": [
+        "Kafka",
+        "RabbitMQ",
+        "Socket.io",
+        "ffmpeg"
+      ]
+    },
+    {
+      "key": "devops_and_cloud",
+      "title": {
+        "ru": "DevOps и облака",
+        "en": "DevOps & cloud"
+      },
+      "items": [
+        "Docker",
+        "Docker Swarm",
+        "Kubernetes",
+        "Helm",
+        "CI/CD",
+        "Jenkins",
+        "GitLab CI",
+        "Nginx",
+        "AWS (S3, Lambda, EC2)",
+        "Google Cloud",
+        "Yandex Cloud",
+        "Grafana",
+        "Prometheus",
+        "Graylog",
+        "Loki",
+        "Sentry"
+      ]
+    },
+    {
+      "key": "testing",
+      "title": {
+        "ru": "Тестирование",
+        "en": "Testing"
+      },
+      "items": [
+        "Jest",
+        "Mocha",
+        "Chai",
+        "Frisby",
+        "Cypress",
+        "Protractor",
+        "Cucumber",
+        "PHPUnit",
+        "TDD",
+        "BDD"
+      ]
+    },
+    {
+      "key": "process_and_tools",
+      "title": {
+        "ru": "Процессы и инструменты",
+        "en": "Process & tools"
+      },
+      "items": [
+        "Agile",
+        "Scrum",
+        "Kanban",
+        "Code Review",
+        "Mentoring",
+        "Архитектура ПО",
+        "Jira",
+        "YouTrack",
+        "Redmine",
+        "Git",
+        "GitLab",
+        "SVN",
+        "Mercurial"
+      ]
+    },
+    {
+      "key": "legacy_and_domain",
+      "title": {
+        "ru": "Legacy и домены",
+        "en": "Legacy & domains"
+      },
+      "items": [
+        "1С (разработка и внедрение)",
+        "IoT / SNMP",
+        "FreeBSD",
+        "GIS (Leaflet, Mapbox)",
+        "Интеграции платёжных и коммуникационных API (Stripe, Plaid, Twilio, Qiwi)"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": {
+        "ru": "Таврический национальный университет им. В. И. Вернадского",
+        "en": "Vernadsky Taurida National University"
+      },
+      "city": {
+        "ru": "Симферополь",
+        "en": "Simferopol"
+      },
+      "faculty": {
+        "ru": "Экономический факультет, кафедра финансов и кредита",
+        "en": "Faculty of Economics, Department of Finance and Credit"
+      },
+      "degree": {
+        "ru": "Специалист",
+        "en": "Specialist"
+      },
+      "field": {
+        "ru": "Финансы и кредит",
+        "en": "Finance and Credit"
+      },
+      "start": 1997,
+      "end": 2002
+    }
+  ],
+  "experience": [
+    {
+      "id": "cirus",
+      "tier": "recent",
+      "company": {
+        "ru": "Сайрус (Cirus)",
+        "en": "Cirus",
+        "url": "https://cirus-it.com/"
+      },
+      "position": {
+        "ru": "Backend TeamLead",
+        "en": "Backend Team Lead"
+      },
+      "location": "Симферополь",
+      "start": "2022-10",
+      "end": null,
+      "current": true,
+      "parallel": false,
+      "parallelNote": "",
+      "url": "https://cirus-it.com/",
+      "summary": {
+        "ru": "Тимлид бэкенда: платформа умного дома / управления жилым комплексом для девелопера Greenwood (от 2 домов до 13 комплексов, ~5 000 квартир); интернет-магазин автозапчастей «Автовсё» (~100 000 наименований); система приёма и обработки заявок для ЖК (абонентская база ~50 000 квартир).",
+        "en": "Backend Team Lead: smart home / residential complex management platform for the Greenwood developer (from 2 buildings to 13 complexes, ~5,000 apartments); Avtovsyo auto parts online store (~100,000 SKUs); request & ticketing system for residential complexes (~50,000 apartments subscriber base)."
+      },
+      "highlights": {
+        "ru": [
+          "Платформа умного дома / управления жилым комплексом: выросла с 2 домов в одном комплексе до 13 комплексов (~5 000 квартир); интеграция инженерного и слаботочного оборудования, система управления парковками и паркингами, интеграция с бухгалтерией застройщика Greenwood.",
+          "Интернет-магазин автозапчастей «Автовсё»: товарная база ~100 000 наименований (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD).",
+          "Система приёма и обработки заявок для жилого комплекса (отдельный проект): внедрение и доработка на базе Zammad, интеграция с АТС, автоматическая регистрация заявок и система управления оповещениями с голосовым сообщением до подъёма трубки (например, о ремонтных работах и отключении горячей воды); абонентская база ~50 000 квартир.",
+          "Полный цикл работы над продуктами: общение с клиентами и выявление требований и процессов → проектирование архитектуры и решений → разработка → развёртывание в облачной инфраструктуре → мониторинг и поддержка пользователей.",
+          "Стек: Node.js, NestJS, Vue, Kubernetes, Docker Swarm, Elasticsearch, CI/CD."
+        ],
+        "en": [
+          "Smart home / residential complex management platform: grew from 2 buildings in one complex to 13 complexes (~5,000 apartments); integration of engineering and low-current equipment, parking management system and integration with Greenwood developer accounting.",
+          "Avtovsyo auto parts online store: catalogue of ~100,000 items (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD).",
+          "Residential complex request & ticketing system (separate project): implementation and customization based on Zammad, PBX integration, automatic ticket registration and notification management with voice messages delivered before the call is answered (e.g. repair works, hot water outages); subscriber base ~50,000 apartments.",
+          "Full product lifecycle: communicating with clients and identifying requirements and processes → architecture and solution design → development → deployment to cloud infrastructure → monitoring and user support.",
+          "Stack: Node.js, NestJS, Vue, Kubernetes, Docker Swarm, Elasticsearch, CI/CD."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "NestJS",
+        "Vue",
+        "Kubernetes",
+        "Docker Swarm",
+        "Elasticsearch",
+        "CI/CD",
+        "Zammad",
+        "АТС",
+        "LLM",
+        "TTS"
+      ]
+    },
+    {
+      "id": "atlas",
+      "tier": "recent",
+      "company": {
+        "ru": "Atlas",
+        "en": "Atlas",
+        "url": "https://atlasbus.by/"
+      },
+      "position": {
+        "ru": "Системный аналитик",
+        "en": "System Analyst"
+      },
+      "location": "Минск",
+      "start": "2022-10",
+      "end": "2023-10",
+      "current": false,
+      "parallel": true,
+      "parallelNote": "параллельный проект/контракт, Cirus — основная работа",
+      "url": "https://atlasbus.by/",
+      "summary": {
+        "ru": "Автоматизация call-центра и система информационного обмена с МВД Беларуси для сервиса пассажирских перевозок.",
+        "en": "Call-center automation and data exchange system with the Ministry of Internal Affairs of Belarus for a passenger transportation service."
+      },
+      "highlights": {
+        "ru": [
+          "Автоматизация call-центра: внедрение системы сбора и анализа обращений пассажиров с интеграцией с телефонией.",
+          "Разработка и внедрение системы информационного обмена с МВД Беларуси для оперативного обмена информацией и мониторинга пассажиропотока."
+        ],
+        "en": [
+          "Call-center automation: implementation of a passenger feedback collection and analysis system integrated with telephony.",
+          "Development and implementation of a data exchange system with the Ministry of Internal Affairs of Belarus for prompt information exchange and passenger flow monitoring."
+        ]
+      },
+      "stack": []
+    },
+    {
+      "id": "potok_digital",
+      "tier": "recent",
+      "company": {
+        "ru": "ООО «Поток-Диджитал» (Potok-Digital)",
+        "en": "Potok-Digital ltd.",
+        "url": "https://www.potok.digital/"
+      },
+      "position": {
+        "ru": "Senior Full Stack JS Developer",
+        "en": "Senior Full Stack JS Developer"
+      },
+      "location": "Москва",
+      "start": "2021-11",
+      "end": "2022-09",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": "https://www.potok.digital/",
+      "summary": {
+        "ru": "Инвестиционная платформа: поддержка и развитие монолитного Node.js-приложения кредитного функционала, перевод легаси на TypeScript, фронтенд на Vue.",
+        "en": "Investment platform: support and development of a monolithic Node.js application for lending functionality, migrating legacy code to TypeScript, Vue frontend."
+      },
+      "highlights": {
+        "ru": [
+          "Поддержка монолитного Node.js-приложения, отвечающего за кредитный функционал инвестиционной платформы (команда 6 человек).",
+          "Перевод легаси-кода с JavaScript на TypeScript, разработка и внедрение новых фич, актуализация старых и написание новых тестов.",
+          "Реализация связанных фронтовых задач на Vue для сокращения времени доставки функционала в продакшн.",
+          "Автотесты (Jest), code review, CI/CD, Docker Swarm, двухнедельные спринты."
+        ],
+        "en": [
+          "Support of the monolithic Node.js application responsible for the lending functionality of the investment platform (team of 6).",
+          "Migrating legacy JavaScript code to TypeScript, developing and shipping new features, updating existing and writing new tests.",
+          "Delivering related Vue frontend tasks to reduce feature time-to-market.",
+          "Automated tests (Jest), code review, CI/CD, Docker Swarm, two-week sprints."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "Vue",
+        "Koa",
+        "PostgreSQL",
+        "Kafka",
+        "Docker",
+        "Kubernetes",
+        "Jest",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "sollers",
+      "tier": "recent",
+      "company": {
+        "ru": "ООО «Соллерс-Технологии» (Sollers Technology)",
+        "en": "Sollers Technology ltd.",
+        "url": "https://www.sollers-auto.com/"
+      },
+      "position": {
+        "ru": "Senior Full Stack Developer",
+        "en": "Senior Full Stack Developer"
+      },
+      "location": "Москва",
+      "start": "2020-08",
+      "end": "2021-11",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": "https://www.sollers-auto.com/",
+      "summary": {
+        "ru": "B2B/B2C-платформа лизинга автомобилей для дилерских центров: расчёт тарифов, обмен сообщениями, интеграция с Java-бэкендом и Camunda.",
+        "en": "B2B/B2C car leasing platform for dealerships: tariff calculation, messaging, integration with Java backend and Camunda."
+      },
+      "highlights": {
+        "ru": [
+          "Разработал сервис расчёта тарифа и графика платежей для лизинга (Node.js / Vue / PostgreSQL).",
+          "Разработал модуль обмена сообщениями между отделами поддержки дилеров и конечными пользователями (Node.js / Socket.io / PostgreSQL).",
+          "Интеграция с Java-бэкендом через REST и пайплайны Camunda; участие в разработке BPMN-схем и их внедрении.",
+          "Частично фронтенд на Vue; работа в Agile, CI/CD, Kubernetes/Helm."
+        ],
+        "en": [
+          "Developed a tariff and payment schedule calculation service for leasing (Node.js / Vue / PostgreSQL).",
+          "Developed a messaging module between dealer support teams and end users (Node.js / Socket.io / PostgreSQL).",
+          "Integration with the Java backend via REST and Camunda pipelines; participated in designing and implementing BPMN schemes.",
+          "Partial Vue frontend work; Agile, CI/CD, Kubernetes/Helm."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "Express",
+        "Vue",
+        "Socket.io",
+        "PostgreSQL",
+        "REST",
+        "Camunda",
+        "Kubernetes",
+        "Helm",
+        "CI/CD",
+        "RxJS",
+        "Ramda"
+      ]
+    },
+    {
+      "id": "black_horse_team",
+      "tier": "recent",
+      "company": {
+        "ru": "Black Horse Team",
+        "en": "Black Horse Team",
+        "url": "https://blackhorseteam.com/"
+      },
+      "position": {
+        "ru": "Senior Full Stack Developer",
+        "en": "Senior Full Stack Developer"
+      },
+      "location": "Симферополь",
+      "start": "2018-08",
+      "end": "2022-04",
+      "current": false,
+      "parallel": true,
+      "parallelNote": "параллельно SpeedAndFunctions (2018–2020), затем Sollers и Potok",
+      "url": "https://blackhorseteam.com/",
+      "summary": {
+        "ru": "Веб-разработка полного цикла: более пяти проектов — от рефакторинга и доработки до разработки с нуля, включая видеохостинг, стриминг, IoT-мониторинг и интеграции с оборудованием.",
+        "en": "Full-cycle web development: more than five projects — from refactoring and improvements to greenfield development, including video hosting, streaming, IoT monitoring and hardware integrations."
+      },
+      "highlights": {
+        "ru": [
+          "Реализовано более пяти проектов разной сложности: тематический видеохостинг MagicFlix, мобильная стриминговая платформа Rhino, сервис пакетной видеообработки Media Morph, система удалённого мониторинга принтеров (IoT), реферальная платформа Novi, единый API управления оборудованием разных производителей.",
+          "Полный цикл: от выяснения бизнес-целей и проектирования архитектуры до разбиения на итерации и задачи, разработки, ручного и автоматического тестирования.",
+          "Разделение архитектурного ревью и код-ревью на уровне задач, статический анализ кода и жёсткий линтер, Scrum, CI/CD."
+        ],
+        "en": [
+          "Delivered more than five projects of various complexity: MagicFlix thematic video hosting, Rhino mobile streaming platform, Media Morph batch video processing service, remote printer monitoring system (IoT), Novi referral platform, unified hardware control API.",
+          "Full cycle: from business goal discovery and architecture design to iteration/task breakdown, development, manual and automated testing.",
+          "Separating architecture review from task-level code review, static code analysis and strict linting, Scrum, CI/CD."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "PHP",
+        "Laravel",
+        "React",
+        "Redux",
+        "Vue",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Docker",
+        "AWS (S3, Lambda, EC2)",
+        "RabbitMQ",
+        "Socket.io",
+        "Hasura",
+        "GraphQL",
+        "ffmpeg",
+        "Sentry",
+        "Grafana",
+        "Prometheus"
+      ]
+    },
+    {
+      "id": "speed_and_functions",
+      "tier": "earlier",
+      "company": {
+        "ru": "SpeedAndFunctions",
+        "en": "SpeedAndFunctions",
+        "url": "https://speedandfunction.com/"
+      },
+      "position": {
+        "ru": "Senior Full Stack Developer",
+        "en": "Senior Full Stack Developer"
+      },
+      "location": "Калифорния, США (удалённо)",
+      "start": "2013-08",
+      "end": "2020-11",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": "https://speedandfunction.com/",
+      "summary": {
+        "ru": "Более 20 проектов на стеках LAMP и MEAN; наставничество, архитектура, code review, внедрение корпоративного статического анализа кода.",
+        "en": "Over 20 projects on LAMP and MEAN stacks; mentoring, architecture, code review, and introduction of corporate static code analysis."
+      },
+      "highlights": {
+        "ru": [
+          "Участие в 20+ проектах на стеках LAMP и MEAN (и других технологиях).",
+          "Наставничество и обучение младших JavaScript-разработчиков.",
+          "Участие в Agile-процессах: Daily Scrum, Backlog Grooming, Sprint Planning, Sprint Review, Retrospectives, Planning Poker.",
+          "Проектирование архитектуры и code review; внедрил практику статического анализа качества кода и закрепил её как корпоративное правило.",
+          "Взаимодействие с нетехническими стейкхолдерами: владельцы проектов, менеджеры, бизнес-аналитики, аккаунт-менеджеры, UI/UX-дизайнеры.",
+          "Оптимизация процесса работы с претензиями в компании."
+        ],
+        "en": [
+          "Participated in 20+ projects on LAMP, MEAN and other stacks.",
+          "Mentored and trained junior JavaScript developers.",
+          "Agile processes: Daily Scrum, Backlog Grooming, Sprint Planning, Sprint Review, Retrospectives, Planning Poker.",
+          "Architecture design and code review; introduced static code quality analysis and established it as a corporate rule.",
+          "Communication with non-technical stakeholders: project owners, managers, business analysts, account managers, UI/UX designers.",
+          "Optimized the company's claims/complaints handling process."
+        ]
+      },
+      "stack": [
+        "PHP",
+        "Node.js",
+        "JavaScript",
+        "TypeScript",
+        "Angular",
+        "React",
+        "D3",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Python/Django",
+        "Docker",
+        "AWS"
+      ]
+    },
+    {
+      "id": "ameria",
+      "tier": "earlier",
+      "company": {
+        "ru": "Ameria GmbH",
+        "en": "Ameria GmbH",
+        "url": "https://www.ameria.de/"
+      },
+      "position": {
+        "ru": "Backend Developer",
+        "en": "Backend Developer"
+      },
+      "location": "Гейдельберг, Германия",
+      "start": "2011-09",
+      "end": "2013-01",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": "https://www.ameria.de/",
+      "summary": {
+        "ru": "Внутрикорпоративные продукты на TYPO3 и система бронирования парковочных мест для аэропорта Франкфурта.",
+        "en": "Internal corporate products based on TYPO3 and a parking booking system for Frankfurt airport."
+      },
+      "highlights": {
+        "ru": [
+          "Работа над внутрикорпоративными клиентскими продуктами на базе CMS TYPO3 (Германия).",
+          "Проект системы бронирования парковочных мест для автостоянок аэропорта Франкфурта (PHP / Symfony / MySQL / SOAP / PHPUnit / Jenkins)."
+        ],
+        "en": [
+          "Worked on internal corporate client products based on TYPO3 CMS (Germany).",
+          "Parking booking system for Frankfurt airport parking lots (PHP / Symfony / MySQL / SOAP / PHPUnit / Jenkins)."
+        ]
+      },
+      "stack": [
+        "PHP",
+        "Symfony",
+        "TYPO3",
+        "MySQL",
+        "SOAP",
+        "PHPUnit",
+        "Jenkins"
+      ]
+    },
+    {
+      "id": "newvision",
+      "tier": "earlier",
+      "company": {
+        "ru": "NewVision",
+        "en": "NewVision",
+        "url": null
+      },
+      "position": {
+        "ru": "Full Stack Developer",
+        "en": "Full Stack Developer"
+      },
+      "location": "Симферополь",
+      "start": "2008-10",
+      "end": "2011-09",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "SEO-ориентированные стартапы: MVC-приложения на LAMP/OOP/TDD, внедрение Agile и парного программирования.",
+        "en": "SEO-oriented startups: MVC applications on LAMP/OOP/TDD, Agile adoption and pair programming."
+      },
+      "highlights": {
+        "ru": [
+          "Архитектура и разработка MVC-приложений с использованием ООП и TDD на стеке LAMP.",
+          "Ревью дизайна и кода для соблюдения лучших практик и высокого качества продукта.",
+          "Эксперименты с Agile-практиками: приглашение Agile-коуча и успешное внедрение подхода в рабочие процессы; парное программирование для передачи знаний.",
+          "Проекты: биржа интернет-трафика, набор SEO-инструментов, маркетинговый сервис Forumok, сервис обработки видео, детектор накрутки трафика."
+        ],
+        "en": [
+          "Architecture and development of MVC applications using OOP and TDD on the LAMP stack.",
+          "Design and code reviews to ensure best practices and high product quality.",
+          "Agile experiments: invited an Agile coach and successfully adopted the approach in day-to-day processes; pair programming for knowledge sharing.",
+          "Projects: internet traffic exchange, SEO toolset, Forumok marketing service, video processing service, traffic bot detector."
+        ]
+      },
+      "stack": [
+        "PHP",
+        "Symfony",
+        "MySQL",
+        "Redis",
+        "MongoDB",
+        "JavaScript",
+        "jQuery",
+        "ffmpeg",
+        "bash",
+        "Mercurial",
+        "SVN"
+      ]
+    },
+    {
+      "id": "qp_crimea",
+      "tier": "earlier",
+      "company": {
+        "ru": "КуПи Крым (QP Crimea)",
+        "en": "QP Crimea",
+        "url": null
+      },
+      "position": {
+        "ru": "Соучредитель, ИТ-директор",
+        "en": "Co-Founder, IT Director"
+      },
+      "location": "Симферополь",
+      "start": "2007-10",
+      "end": "2008-09",
+      "current": false,
+      "parallel": true,
+      "parallelNote": "параллельно B&G",
+      "url": null,
+      "summary": {
+        "ru": "FMCG-дистрибуция: операционная стратегия, бизнес-процессы и системы дистрибуции, склад, логистика, аналитика.",
+        "en": "FMCG distribution: operational strategy, business processes and distribution systems, warehouse, logistics, analytics."
+      },
+      "highlights": {
+        "ru": [
+          "Разработка и внедрение операционной стратегии, бизнес-процессов и систем для дистрибуции: обработка заказов, склад, управление запасами, логистика и транспорт.",
+          "Внедрение аналитических инструментов и систем на основе оперативных данных: мониторинг операций, выявление неэффективностей, оптимизация.",
+          "Автоматизация взаимоотношений с поставщиками и товарного кредитования клиентов."
+        ],
+        "en": [
+          "Developed and implemented operational strategy, business processes and systems for distribution: order processing, warehouse, inventory management, logistics and transport.",
+          "Implemented analytical tools and systems based on operational data: operations monitoring, inefficiency detection, optimization.",
+          "Automated supplier relationships and customer commodity lending."
+        ]
+      },
+      "stack": []
+    },
+    {
+      "id": "bg_group",
+      "tier": "legacy",
+      "company": {
+        "ru": "B&G (оптовая торговля, логистика, сеть филиалов и розничных магазинов)",
+        "en": "B&G Group",
+        "url": null
+      },
+      "position": {
+        "ru": "Отдел развития бизнеса (разработка и автоматизация)",
+        "en": "Business Development / Software Developer"
+      },
+      "location": "Крым",
+      "start": "2005-07",
+      "end": "2008-10",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "Оптимизация бизнес-процессов торгового предприятия и разработка систем учёта.",
+        "en": "Business process optimization for a trading enterprise and development of accounting systems."
+      },
+      "highlights": {
+        "ru": [
+          "Оптимизация бизнес-процессов предприятия, разработка и сопровождение систем учёта, консолидация первичных документов и отчётности, проектирование архитектуры.",
+          "Открытие новых филиалов: запуск системы, обучение персонала.",
+          "Разработал и внедрил систему визуальной оптимизации маршрутов доставки и загрузки автотранспорта."
+        ],
+        "en": [
+          "Optimized enterprise business processes, developed and maintained accounting systems, consolidated primary documents and reporting, designed architecture.",
+          "Opened new branches: launched the system, trained staff.",
+          "Developed and implemented visual optimization of delivery routes and truck loading."
+        ]
+      },
+      "stack": [
+        "1С",
+        "SQL",
+        "PHP",
+        "Flex",
+        "ActionScript 3",
+        "HTML",
+        "JavaScript",
+        "GIS"
+      ]
+    },
+    {
+      "id": "koktebel",
+      "tier": "legacy",
+      "company": {
+        "ru": "Винзавод «Коктебель»",
+        "en": "Koktebel Winery"
+      },
+      "position": {
+        "ru": "Разработчик / внедрение 1С",
+        "en": "Software Developer (1C)"
+      },
+      "location": "Коктебель",
+      "start": "2004-03",
+      "end": "2005-06",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "Внедрение системы управления производством и электронного документооборота на винзаводе.",
+        "en": "Implementation of a production management system and electronic document flow at a winery."
+      },
+      "highlights": {
+        "ru": [
+          "Запуск и внедрение системы управления производством и электронного документооборота, доработка и сопровождение, интеграция с бухгалтерским учётом, обучение персонала."
+        ],
+        "en": [
+          "Launched and implemented a production management and electronic document flow system, customization and support, integration with accounting, staff training."
+        ]
+      },
+      "stack": [
+        "1С",
+        "SQL"
+      ]
+    },
+    {
+      "id": "palas",
+      "tier": "legacy",
+      "company": {
+        "ru": "Компания «Палас» (сеть супермаркетов)",
+        "en": "Palas retail chain"
+      },
+      "position": {
+        "ru": "Разработчик 1С",
+        "en": "1C Developer"
+      },
+      "location": "Крым",
+      "start": "2003-01",
+      "end": "2004-03",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "Доработка и сопровождение системы учёта розничной сети.",
+        "en": "Customization and support of the accounting system for a retail chain."
+      },
+      "highlights": {
+        "ru": [
+          "Доработка и сопровождение системы учёта в сфере розничной торговли для сети супермаркетов."
+        ],
+        "en": [
+          "Customization and support of the accounting system in retail for a supermarket chain."
+        ]
+      },
+      "stack": [
+        "1С",
+        "MSSQL"
+      ]
+    },
+    {
+      "id": "pioner",
+      "tier": "legacy",
+      "company": {
+        "ru": "Компания «Пионер»",
+        "en": "Pioner Ltd."
+      },
+      "position": {
+        "ru": "Разработчик 1С",
+        "en": "1C Developer"
+      },
+      "location": "Крым",
+      "start": "2002-04",
+      "end": "2003-01",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "Адаптация ПО к бизнес-процессам оптовой торговли.",
+        "en": "Adapting software to wholesale trade business processes."
+      },
+      "highlights": {
+        "ru": [
+          "Разработка и адаптация ПО к особенностям бизнес-процессов предприятия в сфере оптовой торговли.",
+          "Подключение новых филиалов к консолидированной системе торгового и бухгалтерского учёта.",
+          "Интеграция фискального оборудования."
+        ],
+        "en": [
+          "Developed and adapted software to the enterprise's wholesale business processes.",
+          "Connected new branches to the consolidated trade and accounting system.",
+          "Integrated fiscal equipment."
+        ]
+      },
+      "stack": [
+        "1С",
+        "MSSQL"
+      ]
+    },
+    {
+      "id": "skynet",
+      "tier": "legacy",
+      "company": {
+        "ru": "Интернет-кафе SkyNet",
+        "en": "SkyNet Internet cafe"
+      },
+      "position": {
+        "ru": "Системный администратор / разработчик",
+        "en": "Sysadmin / Developer"
+      },
+      "location": "Крым",
+      "start": "2001-07",
+      "end": "2002-04",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "Администрирование сервера и система учёта интернет-трафика.",
+        "en": "Server administration and internet traffic accounting system."
+      },
+      "highlights": {
+        "ru": [
+          "Администрирование сервера.",
+          "Разработал систему централизованного учёта и управления интернет-трафиком (FreeBSD, bash, awk, sed, ipfw): включение оплаченного времени, учёт трафика, печать чеков, статистика и отчёты за день/месяц."
+        ],
+        "en": [
+          "Server administration.",
+          "Developed a centralized internet traffic accounting and management system (FreeBSD, bash, awk, sed, ipfw): enabling paid time, traffic accounting, receipt printing, statistics and daily/monthly reports."
+        ]
+      },
+      "stack": [
+        "FreeBSD",
+        "bash",
+        "awk",
+        "sed",
+        "ipfw"
+      ]
+    },
+    {
+      "id": "oup_ukraine",
+      "tier": "legacy",
+      "company": {
+        "ru": "Представительство Oxford University Press в Украине / «Агровнедрение»",
+        "en": "Oxford University Press representative office in Ukraine / Agrovnedrenie"
+      },
+      "position": {
+        "ru": "IT-специалист / разработчик",
+        "en": "IT Specialist / Developer"
+      },
+      "location": "Украина",
+      "start": "1997-01",
+      "end": "2001-07",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "IT, учёт, логистика и оптимизация бизнеса; внедрение 1С.",
+        "en": "IT, accounting, logistics and business optimization; 1C implementation."
+      },
+      "highlights": {
+        "ru": [
+          "Внедрил систему 1С, что позволило в разы сократить время разработки по сравнению с продуктами на C++/Delphi.",
+          "Проекты: программа учёта командировочных расходов (C), система приёма и обработки заказов и складского учёта (1С)."
+        ],
+        "en": [
+          "Implemented 1C, which cut development time dramatically compared to C++/Delphi products.",
+          "Projects: travel expense accounting program (C), order processing and warehouse accounting system (1C).",
+          "Automated accounting and warehouse operations for a small trading company (C++, Delphi, 1C, FreeBSD)."
+        ]
+      },
+      "stack": [
+        "1С",
+        "C++",
+        "Delphi",
+        "SVN",
+        "CodeBase",
+        "Turbo Vision"
+      ]
+    },
+    {
+      "id": "rivc_health",
+      "tier": "legacy",
+      "company": {
+        "ru": "Республиканский информационно-вычислительный центр при Министерстве здравоохранения Крыма (отдел АСУ)",
+        "en": "Republican IT Center of the Crimean Ministry of Health"
+      },
+      "position": {
+        "ru": "Оператор ПК → разработчик",
+        "en": "PC Operator → Software Developer"
+      },
+      "location": "Симферополь",
+      "start": "1994-09",
+      "end": "1997-02",
+      "current": false,
+      "parallel": false,
+      "parallelNote": "",
+      "url": null,
+      "summary": {
+        "ru": "Разработка и внедрение системы учёта пострадавших от аварии на ЧАЭС, автоматизация учреждений здравоохранения.",
+        "en": "Development and implementation of a Chernobyl accident victims registry, automation of healthcare institutions."
+      },
+      "highlights": {
+        "ru": [
+          "Разработал и внедрил систему учёта пострадавших от аварии на Чернобыльской АЭС: схема БД, рабочее место оператора, еженедельная передача данных в Киев по UUPC и dial-up.",
+          "Разработал «Меню-раскладку» для расчёта меню и объёмов закупки продуктов в санаториях Минздрава Крыма (1995–1997).",
+          "Сопровождение и поддержка систем отдела статистики и бухгалтерского учёта; внедрение систем бухгалтерского учёта в лечебных учреждениях Крыма (FoxPro/C++)."
+        ],
+        "en": [
+          "Developed and implemented a Chernobyl accident victims registry: database schema, operator workstation, weekly data transfer to Kyiv via UUPC and dial-up.",
+          "Developed the 'Menu-Layout' program for menu planning and food purchasing volumes in the Ministry of Health sanatoriums (1995–1997).",
+          "Maintained and supported statistical and accounting systems; implemented accounting systems in Crimean healthcare institutions (FoxPro/C++)."
+        ]
+      },
+      "stack": [
+        "C",
+        "Turbo Vision",
+        "CodeBase",
+        "dBase",
+        "FoxPro",
+        "UUPC",
+        "dial-up"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "date": "2026-12-28",
+      "issuer": "CodeSignal",
+      "title": "TypeScript Map in Practice: Revision and Application (Advanced Coding Interview Preparation with TypeScript learning path)",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/739",
+      "image": "codesignal-ts-map.png"
+    },
+    {
+      "date": "2026-06-07",
+      "issuer": "upGrad",
+      "title": "Introduction to NFTs",
+      "url": null,
+      "image": "upgrad-nft.jpeg"
+    },
+    {
+      "date": "2025-11-30",
+      "issuer": "CodeSignal",
+      "title": "Intro to GraphQL with Apollo Server 4 and TypeScript (learning path)",
+      "url": null,
+      "image": "codesignal-graphql-path.png"
+    },
+    {
+      "date": "2025-11-30",
+      "issuer": "CodeSignal",
+      "title": "Advanced GraphQL Data Patterns and Fetching",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/755",
+      "image": "codesignal-graphql-patterns.png"
+    },
+    {
+      "date": "2025-11-14",
+      "issuer": "CodeSignal",
+      "title": "GraphQL Mutations and Advanced Apollo Server",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/754",
+      "image": "codesignal-graphql-mutations.png"
+    },
+    {
+      "date": "2025-11-06",
+      "issuer": "CodeSignal",
+      "title": "Introduction to GraphQL and Apollo Server",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/753",
+      "image": "codesignal-graphql-intro.png"
+    },
+    {
+      "date": "2025-10-24",
+      "issuer": "CodeSignal",
+      "title": "Multidimensional Arrays and Their Traversal in TypeScript",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/736",
+      "image": "codesignal-arrays.png"
+    },
+    {
+      "date": "2025-10-20",
+      "issuer": "CodeSignal",
+      "title": "Building a Personal Tutor Service With DeepSeek and Express (Back-End and API Development)",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/1236",
+      "image": "codesignal-deepseek-tutor.png"
+    },
+    {
+      "date": "2025-10-04",
+      "issuer": "CodeSignal",
+      "title": "Advanced Interview Prep for Senior Engineers in TypeScript (learning path)",
+      "url": null,
+      "image": "codesignal-interview-prep.png"
+    },
+    {
+      "date": "2025-09-24",
+      "issuer": "CodeSignal",
+      "title": "Querying and Session Management with DeepSeek and JS",
+      "url": "https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/1234",
+      "image": "codesignal-deepseek-querying.png"
+    },
+    {
+      "date": "2023-08-16",
+      "issuer": "Course certificate",
+      "title": "RabbitMQ course",
+      "url": null,
+      "image": "legacy_cu_ml_rabbit_mq.png"
+    },
+    {
+      "date": "2022-10-18",
+      "issuer": "freeCodeCamp",
+      "title": "Data Visualization (D3)",
+      "url": "https://www.freecodecamp.org/certification/andrewb76/data-visualization",
+      "image": "fcc-data-viz.png"
+    },
+    {
+      "date": "2022-10-09",
+      "issuer": "freeCodeCamp",
+      "title": "Front-End Development Libraries",
+      "url": "https://freecodecamp.org/certification/andrewb76/front-end-development-libraries",
+      "image": "fcc-frontend-libraries.png"
+    },
+    {
+      "date": "2022-10-07",
+      "issuer": "freeCodeCamp",
+      "title": "Legacy JavaScript Algorithms and Data Structures",
+      "url": "https://freecodecamp.org/certification/andrewb76/javascript-algorithms-and-data-structures",
+      "image": "fcc-js-algorithms.png"
+    },
+    {
+      "date": "2022-10",
+      "issuer": "TestAutomationUniversity",
+      "title": "Source Control for Test Automation with Git",
+      "url": "https://testautomationu.applitools.com/certificate/?id=3957c319",
+      "image": "tau-git.png"
+    },
+    {
+      "date": "2022-10",
+      "issuer": "Mind Luster",
+      "title": "Exploring Docker",
+      "url": "https://www.mindluster.com/student/certificate/718402762",
+      "image": "mindluster-docker.jpg"
+    },
+    {
+      "date": "2018-05",
+      "issuer": "Stepik / Институт биоинформатики",
+      "title": "Программирование на Python",
+      "url": "https://stepik.org/cert/107778",
+      "image": "stepik-python.png"
+    },
+    {
+      "date": "2017-04-28",
+      "issuer": "freeCodeCamp",
+      "title": "Legacy Front-End Developer Certification",
+      "url": "https://www.freecodecamp.org/certification/andrewb76/legacy-front-end",
+      "image": "fcc-legacy-frontend.png"
+    },
+    {
+      "date": "2014-03",
+      "issuer": "MongoDB University",
+      "title": "M101JS: MongoDB for Node.js Developers",
+      "url": "https://university.mongodb.com/course_completion/906576af9f244bd0b90a28bd8c1a80b4/printable",
+      "image": "legacy_cu_mongo.png"
+    }
+  ],
+  "projects": [
+    {
+      "key": "mz_chernobyl",
+      "group": "Минздрав Крыма / РИВЦ, 1994–1997",
+      "title": {
+        "ru": "Система учёта пострадавших от Чернобыльской аварии",
+        "en": "The system of medical registration of victims of the Chernobyl accident"
+      },
+      "description": {
+        "ru": "Система учета пострадавших от Чернобыльской аварии проживающих на территории Крымской республики. Изначально учет велся на бумажных картах, в зоне моей ответственности было автоматизировать этот процесс и наладить переодическую отправку данных в главный ИЦ. Под бдительным глазом старших товарищей я разработал схему БД и написал рабочее место оператора для занесения данных в базу. Также раз в неделю я передавал свежие данные в Киев по протоколу UUPC и dialUp соединению. Работа с базой осуществлялась библиотекой codebase, а пользовательский интерфейс был реализован через библиотеку turbovision",
+        "en": "A system for registering victims of the Chernobyl accident living in the Crimean Republic. Initially records were kept on paper cards; I automated the process and set up periodic data transfer to the main information center. I developed the database schema and an operator workstation. Once a week I sent fresh data to Kyiv via the UUPC protocol and a dial-up connection. The database layer used the CodeBase library, and the UI was implemented with Turbo Vision."
+      },
+      "stack": [
+        "c",
+        "turbovision",
+        "dBase3"
+      ],
+      "from": "1994-01",
+      "to": "1997-01",
+      "fromYear": 1994,
+      "toYear": 1997,
+      "current": false,
+      "url": null,
+      "short": "Chernobyl",
+      "country": "ua",
+      "screens": [
+        "mz_chernobyl.png"
+      ],
+      "featured": true,
+      "needsReview": true
+    },
+    {
+      "key": "mz_gl_book",
+      "group": "Минздрав Крыма / РИВЦ, 1994–1997",
+      "title": {
+        "ru": "Министерство Здравоохранения Крыма, Меню - раскладка",
+        "en": "Ministry of Health of Crimea, Menu-Layout"
+      },
+      "description": {
+        "ru": "Меню - раскладка. Программа для составления меню и расчета объемов закупки продуктов в санаториях принадлежащих министерству здравоохранения Крыма",
+        "en": "Menu/Layout. A program for compiling menus and calculating the volume of purchases of products in sanatoriums belonging to the Crimean Healthcare department"
+      },
+      "stack": [
+        "c",
+        "turbovision",
+        "dBase3"
+      ],
+      "from": "1995-08",
+      "to": "1997-01",
+      "fromYear": 1995,
+      "toYear": 1997,
+      "current": false,
+      "url": null,
+      "short": "Menu Calc",
+      "country": "ua",
+      "screens": [
+        "mz_chernobyl.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "oup_1c",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Предстовительство Oxford University Press в Украине",
+        "en": "Subdivision of Oxford University Press in Ukraine"
+      },
+      "description": {
+        "ru": "Программа по учету командировочных расходов на С, Cистема приёма и обработки заказов и складского учета на 1С",
+        "en": "Program for accounting of travel expenses, System for receiving and processing orders and warehouse accounting."
+      },
+      "stack": [
+        "c++",
+        "Delphi",
+        "svn",
+        "codebase",
+        "turbovision",
+        "1c"
+      ],
+      "from": "1997-02",
+      "to": "2001-06",
+      "fromYear": 1997,
+      "toYear": 2001,
+      "current": false,
+      "url": null,
+      "short": "OUP Ukraine",
+      "country": "en",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_victoria_vita",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Автоматиация складского учета в небольшой торговой компании",
+        "en": "Automation of warehouse accounting in a small trading company"
+      },
+      "description": {
+        "ru": "Поддержка IT инфраструктуры небольшой оптовой торговой фирмы, доработка ПО под нужды бизнеса.",
+        "en": "Support for the IT infrastructure of a small wholesale trading company, software development for the needs of the business."
+      },
+      "stack": [
+        "1c"
+      ],
+      "from": "2001-01",
+      "to": "2003-01",
+      "fromYear": 2001,
+      "toYear": 2003,
+      "current": false,
+      "url": null,
+      "short": "1C VictoriaVita",
+      "country": "ru",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_ozenbash",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Автоматиация складского учета в небольшой торговой компании",
+        "en": "Automation of warehouse accounting in a small trading company"
+      },
+      "description": {
+        "ru": "Поддержка IT инфраструктуры небольшой оптовой торговой фирмы, доработка ПО под нужды бизнеса.",
+        "en": "Support for the IT infrastructure of a small wholesale trading company, software development for the needs of the business."
+      },
+      "stack": [
+        "1c"
+      ],
+      "from": "2001-08",
+      "to": "2002-09",
+      "fromYear": 2001,
+      "toYear": 2002,
+      "current": false,
+      "url": null,
+      "short": "1C Ozenbash",
+      "country": "ru",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sn_traffic_control",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Система учета и реализации интернет трафика",
+        "en": "The system of accounting and selling of Internet traffic"
+      },
+      "description": {
+        "ru": "Система учета и реализации интернет трафика. Система позволяла включать интернет на оплаченное время на выбранных компах внутри сети, считать трафик, печатать чеки, собирать статистику и делать дневные и месячные отчеты. Система была написана с помощью bash скриптов и других cli утилит awk, sed, ipfw, и тд., управление осуществлялось в терминале, через текстовое меню.",
+        "en": "The system of accounting and selling of Internet traffic. The system allowed turning on the Internet for paid time on selected PC within the company network, counting traffic, printing checks, collect statistics and make daily and monthly reports. The system was written using bash scripts and other cli utilities like sed awk, ipfw, etc., UI control was carried out in the terminal, through the text menu."
+      },
+      "stack": [
+        "freebsd",
+        "cliUtils",
+        "bash"
+      ],
+      "from": "2001-06",
+      "to": "2002-04",
+      "fromYear": 2001,
+      "toYear": 2002,
+      "current": false,
+      "url": null,
+      "short": "TraficControl",
+      "country": "ua",
+      "screens": [
+        "sn_traffic_control.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_pioner",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Автоматизация бизнес процессов торговой компании",
+        "en": "Automation of business processes of a trading company"
+      },
+      "description": {
+        "ru": "Внедрение системы товарного учета и взаиморасчетов. Доработка системы под нужды бизнеса, обучение сотрудников, обеспечение обмена данными с филиалами.",
+        "en": "Implementation of warehouse and accounting systems. Custom tuning based on business requirements. Personals training of employees. Support data migrations between company remote offices and warehouses."
+      },
+      "stack": [
+        "1c",
+        "mssql"
+      ],
+      "from": "2002-04",
+      "to": "2003-01",
+      "fromYear": 2002,
+      "toYear": 2003,
+      "current": false,
+      "url": null,
+      "short": "1C Pioneer",
+      "country": "ua",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_palas",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Network of building supermarkets \"Palace\"",
+        "en": "Network of building supermarkets \"Palace\""
+      },
+      "description": {
+        "ru": "Сеть супермаркетов на территории Украины специализирующихся на торговле напольными покрытиями и сопутствующими товарами. В составе отдела из 5ти человек занимался разработкой и внедрением доработок реализующий особенности работы с нештучными товарами.",
+        "en": "A network of supermarkets in Ukraine specializing in the sale of floor coverings and related products. Was working in IT department of 5 people. In area of my responsibility was extending of the existent trade system with additional features of working with non-piece goods."
+      },
+      "stack": [
+        "1c",
+        "mssql"
+      ],
+      "from": "2003-01",
+      "to": "2004-03",
+      "fromYear": 2003,
+      "toYear": 2004,
+      "current": false,
+      "url": null,
+      "short": "1C Palas",
+      "country": "ua",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_B&G",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "B&G Group",
+        "en": "B&G Group"
+      },
+      "description": {
+        "ru": "Кпупный региональный FMCG дистрибьютор с большой сетью розничных магазинов и транспортной и логистической компанией. Работал инженером в отделе развития бизнеса. Занимались анализом существующих процессов, их автоматизацией и оптимизацией.",
+        "en": "Large regional FMCG distributor with a large network of retail stores and a transport and logistics company. Worked as an engineer in the business development department. We were engaged in the analysis of existing processes, their automation and optimization."
+      },
+      "stack": [
+        "1c",
+        "mssql",
+        "js",
+        "html",
+        "googleAPI"
+      ],
+      "from": "2004-03",
+      "to": "2008-10",
+      "fromYear": 2004,
+      "toYear": 2008,
+      "current": false,
+      "url": null,
+      "short": "1C B&G",
+      "country": "ua",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_koktebel",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Коньячный завод \"Коктебель\"",
+        "en": "Brandy factory \"Koktebel\""
+      },
+      "description": {
+        "ru": "Большой проект, доработка и внедрение системы управления предприятием на базе конфигурации \"1С Производство\" на заводе \"Коктебель\". Автоматицация бухгалтерии, учет ГСМ и транспотрного парка, учет по с/х и виноградникам. Работа велась на территории завода коммандой из 10ти человек.",
+        "en": "Large project for \"Koktebel\" factory. Implement enterprise management system based on the configuration \"1C ERP\". Adopting to business requirements from different factory departments like: logistic, accounting department, transport park, agriculture and vineyards. The work was carried out on the territory of the plant by a team of 10 people."
+      },
+      "stack": [
+        "1c"
+      ],
+      "from": "2004-05",
+      "to": "2005-02",
+      "fromYear": 2004,
+      "toYear": 2005,
+      "current": false,
+      "url": null,
+      "short": "1C Koktebel",
+      "country": "ua",
+      "screens": [
+        "1c_koktebel.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "1c_aviatur",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Туристическое агенство",
+        "en": "Travel agency"
+      },
+      "description": {
+        "ru": "Разработка и сопровождение модуля резервирования и покупки авиабилетов на базе 1Сб для туристического агентства",
+        "en": "Development and support of a module for booking and purchasing tickets based on 1C, for a travel agency, support and maintenance of the system."
+      },
+      "stack": [
+        "1c",
+        "aeroflotAPI"
+      ],
+      "from": "2005-04",
+      "to": "2007-05",
+      "fromYear": 2005,
+      "toYear": 2007,
+      "current": false,
+      "url": null,
+      "short": "1C Aviatur",
+      "country": "ua",
+      "screens": [
+        "1c.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "fr_massandra",
+      "group": "Ранние проекты: 1С, автоматизация, веб (1997–2008)",
+      "title": {
+        "ru": "Интернет магазин Массандровских вин",
+        "en": "Massandra wine internet market"
+      },
+      "description": {
+        "ru": "Интернет магазин вина из коллекции \"Массандра\", Сделал для себя, как проба пера в новых на тот момент для меня web технологиях, магазин долго приносил доход, был продан.",
+        "en": "Online wine store from the \"Massandra\" collection, Was made for myself, as a first step in new for me web technology, the store brought income for a long time, in final was sold."
+      },
+      "stack": [
+        "php",
+        "mysql",
+        "js",
+        "jquery",
+        "css",
+        "handlebars",
+        "git"
+      ],
+      "from": "2006-01",
+      "to": "2006-05",
+      "fromYear": 2006,
+      "toYear": 2006,
+      "current": false,
+      "url": null,
+      "short": "Massandra market",
+      "country": "ru",
+      "screens": [
+        "fr_massandra.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "nv_link_trade",
+      "group": "NewVision, 2008–2011",
+      "title": {
+        "ru": "Биржа интернет трафика",
+        "en": "Internet traffic exchange service"
+      },
+      "description": {
+        "ru": "Биржа интернет трафика. С одной стороны были владельцы площадок, они могли настраивать у себя в админке поведение системы, например вести списки по тематике ссылок в разрезе представленных площадок, настраивать различные фильтры, стоп слова. С другой стороны выступали покупатели трафика, они имели доступ к списку предоставляемых продавцами площадок и могли выбирать наиболее подходящие и эффективные из них",
+        "en": "Internet traffic exchange. On the one hand, they were the owners of the sites, they could harm themselves in the admin panel of the system behavior, for example, maintain lists by topic in the context of the sites presented, for various filters, stop words. On the other hand, the interests of buyers, they have access to a list of trading platforms and have a choice the most suitable and closest of them"
+      },
+      "stack": [
+        "js",
+        "php",
+        "mysql",
+        "jquery",
+        "underscore",
+        "symfony",
+        "svn",
+        "mercurial",
+        "vagrant",
+        "twitterAPI",
+        "facebookAPI"
+      ],
+      "from": "2008-01",
+      "to": "2010-06",
+      "fromYear": 2008,
+      "toYear": 2010,
+      "current": false,
+      "url": null,
+      "short": "Link Trade",
+      "country": "ua",
+      "screens": [
+        "nv_link_trade.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "nv_seotop",
+      "group": "NewVision, 2008–2011",
+      "title": {
+        "ru": "Набор СЕО инструментов",
+        "en": "A set of SEO tools"
+      },
+      "description": {
+        "ru": "Набор СЕО инструментов для продвижения ресурсов в социальных сетях, форумах, новостных лентах и сервисах социальных закладок. Генератор уникальных текстов по ключевым словам, и т.д.",
+        "en": "A set of SEO tools for promoting resources in social networks, forums, news feeds and social bookmarking services. Generator of unique texts by keywords, etc."
+      },
+      "stack": [
+        "js",
+        "php",
+        "mysql",
+        "underscore",
+        "jquery",
+        "symfony",
+        "svn",
+        "mercurial",
+        "vagrant"
+      ],
+      "from": "2008-01",
+      "to": "2010-06",
+      "fromYear": 2008,
+      "toYear": 2010,
+      "current": false,
+      "url": null,
+      "short": "SEO TOP",
+      "country": "ua",
+      "screens": [
+        "nv_seotop.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "nv_forumok",
+      "group": "NewVision, 2008–2011",
+      "title": {
+        "ru": "Форумок Маркетинг/СЕО сервис",
+        "en": "Forumok Marketing/SEO service"
+      },
+      "description": {
+        "ru": "Форумок - комплексная система продвижения товаров и услуг в социальных сервисах рунета: форумы, Twitter, ВКонтакте, Facebook, Мой мир@mail.ru, Google+. Сотни тысяч пользователей моментально отреагируют на ваше предложение. Простой и в тоже время гибкий заказ позволит вам быть первым в своем деле - ведь нет более активной аудитории, чем форумы и твиттер. Для твиттерян и форумчан это монетизация своего любимого дела и общения на своих сервисах.",
+        "en": "Forumok is a complex system for promoting goods and services in the social services of the Russian Internet: forums, Twitter, VKontakte, Facebook, My world@mail.ru, Google+. Hundreds of thousands of users will instantly respond to your offer. Simple and at the same time a flexible order will allow you to be the first in your business - after all, there is no more active audience than forums and twitter. For twitterers and forum users it is the monetization of your favorite business and communication on your services."
+      },
+      "stack": [
+        "js",
+        "jquery",
+        "php",
+        "symfony",
+        "mysql",
+        "twitterAPI",
+        "facebookAPI",
+        "mercurial"
+      ],
+      "from": "2009-01",
+      "to": "2010-06",
+      "fromYear": 2009,
+      "toYear": 2010,
+      "current": false,
+      "url": "https://forumok.com/",
+      "short": "Forumok",
+      "country": "ua",
+      "screens": [
+        "nv_forumok.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "nv_bot_detector",
+      "group": "NewVision, 2008–2011",
+      "title": {
+        "ru": "TrafficTrade детектор накрутки трафика",
+        "en": "TrafficTrade traffic bot detector"
+      },
+      "description": {
+        "ru": "Сервис оценки качества покупаемого трафика. Часть более крупной системы по покупке продаже трафика. Задачей сервиса было выявление роботов генерирующих трафик путём специальных станиц ловушек.",
+        "en": "Service for assessing the quality of purchased traffic. Part of a larger system for buying and selling traffic. The service request was to detect robots generating traffic from certain trap pages."
+      },
+      "stack": [
+        "php",
+        "mysql",
+        "js",
+        "css",
+        "html",
+        "mercurial"
+      ],
+      "from": "2010-01",
+      "to": "2010-12",
+      "fromYear": 2010,
+      "toYear": 2010,
+      "current": false,
+      "url": null,
+      "short": "TrafficQuality",
+      "country": "ua",
+      "screens": [
+        "nv_anti_bot.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "nv_video preview_builder",
+      "group": "NewVision, 2008–2011",
+      "title": {
+        "ru": "Сервис обработки видео",
+        "en": "Video processing service"
+      },
+      "description": {
+        "ru": "Админ-модуль для подготовки CD/DVD фильмов для заливки на видео хостинг. Проверка и нормализация формата и разрешения, выбор кадра для тайтла. Генерация короткого превью",
+        "en": "Admin module for preparing CD/DVD movies for uploading to video hosting. Checking and normalizing the format and resolution, selecting a frame for the title. Short preview generation"
+      },
+      "stack": [
+        "ffmpeg",
+        "bash",
+        "imageMagic",
+        "mercurial"
+      ],
+      "from": "2010-01",
+      "to": "2010-12",
+      "fromYear": 2010,
+      "toYear": 2010,
+      "current": false,
+      "url": null,
+      "short": "Video tools",
+      "country": "ua",
+      "screens": [
+        "nv_video_preview_builder.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "am_frankfurt",
+      "group": "Ameria GmbH, 2011–2013",
+      "title": {
+        "ru": "Интеграция Апи паркинга на сайте аэропорта",
+        "en": "Implementing ParkingAPI on airport site."
+      },
+      "description": {
+        "ru": "Веб-интерфейс для бронирования парковочных мест, интеграция с API для аэропорта Франкфурта",
+        "en": "Web interface for booking parking slots, integration with API for Frankfurt airport"
+      },
+      "stack": [
+        "rabbitmq",
+        "php",
+        "mysql",
+        "svn"
+      ],
+      "from": "2011-01",
+      "to": "2011-07",
+      "fromYear": 2011,
+      "toYear": 2011,
+      "current": false,
+      "url": null,
+      "short": "Parking API",
+      "country": "dm",
+      "screens": [
+        "am_frankfurt.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_american_certified",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "American Certified, торговая площадка",
+        "en": "American Certified, marketplace"
+      },
+      "description": {
+        "ru": "American Certified — ваш поставщик всего, что сделано в Америке, и активный участник движения за сознательное потребление. С помощью нашего интернет-магазина (более 3 миллионов товаров от тысяч производителей) и подробного каталога американских производителей мы надеемся дать потребителям возможность принимать обоснованные и ответственные решения о покупке и поддержать те предприятия, которые, по их мнению, действуют в соответствии с их идеалами, будь то наемные работники. работников профсоюзов, нанимает на работу ветеранов или производит углеродно-нейтральную продукцию.",
+        "en": "American Certified is your source for everything Made-in-America, and an active participant in the conscious consumer movement. Through our online store (Over 3 million products by thousands of makers) and detailed directory of American makers, we hope to empower consumers to make informed, responsible purchasing decisions and support those businesses they feel operate along their ideals-be it whether the business hires union workers, employs veterans, or produces carbon neutral products."
+      },
+      "stack": [
+        "php",
+        "magento",
+        "mysql"
+      ],
+      "from": "2013-02",
+      "to": "2016-04",
+      "fromYear": 2013,
+      "toYear": 2016,
+      "current": false,
+      "url": null,
+      "short": "American Certified",
+      "country": "us",
+      "screens": [
+        "sf_americancertified.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_info_wall",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Infowall, легковесная СМS",
+        "en": "Infowall, A lightweight CMS"
+      },
+      "description": {
+        "ru": "Легкая CMS, разработанная для пользователей компьютеров начального уровня, Простые в использовании функции администрирования Infowall предоставляют контент-менеджерам с возможностью создания надежной CMS, способной обрабатывать даже самые сложные типы контента.",
+        "en": "A lightweight CMS, designed with the entry-level computer user in mind, Infowall’s easy to use administration features provide content managers with the ability to create a robust CMS capable of handling even the most intricate types of content."
+      },
+      "stack": [
+        "js",
+        "express",
+        "mongodb",
+        "bootstrap",
+        "underscore",
+        "backbone",
+        "git"
+      ],
+      "from": "2013-06",
+      "to": "2015-06",
+      "fromYear": 2013,
+      "toYear": 2015,
+      "current": false,
+      "url": null,
+      "short": "Infowall",
+      "country": "us",
+      "screens": [
+        "sf_infowall.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_safetytag",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Safetytag, Проект призванный улучшить качество медицинской помощи за счет своевременного предоставления критически важной информации о поцеенте",
+        "en": "Safetytag, A project designed to improve the quality of care through the timely provision of critical information about the patient"
+      },
+      "description": {
+        "ru": "SaaS платформа , Предназначенная хранить медицинские предписания и ограничения школьных команд и спортивных секций, где на тренировках и играх нет подготовленного медицинского персонала.",
+        "en": "A SaaS platform that addresses a problem in youth sports today, where practices and games don’t have medically trained personnel on hand to handle injuries and chronic illnesses."
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "sails",
+        "mongodb",
+        "redis",
+        "nginx",
+        "paypalAPI",
+        "cucumber",
+        "jasmine",
+        "jenkins",
+        "less",
+        "apacheBenchmark",
+        "Bees with machine guns"
+      ],
+      "from": "2013-02",
+      "to": "2016-04",
+      "fromYear": 2013,
+      "toYear": 2016,
+      "current": false,
+      "url": null,
+      "short": "Safetytag",
+      "country": "us",
+      "screens": [
+        "sf_safetytag.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "sf_sport",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Прилошения Спортивной Статистики",
+        "en": "Sport Statistics Apps"
+      },
+      "description": {
+        "ru": "Разработка UI с отображением статистики для серии спортивных приложений (футбол, баскетбол, бейсбол,...) для компании \"One Two See\"",
+        "en": "Assisted \"One Two See\" development team with a UI engineering effort and QA. (football, basketball, baseball,...)"
+      },
+      "stack": [
+        "js",
+        "css",
+        "svg",
+        "d3",
+        "git"
+      ],
+      "from": "2013-01",
+      "to": "2014-01",
+      "fromYear": 2013,
+      "toYear": 2014,
+      "current": false,
+      "url": null,
+      "short": "Sport Apps",
+      "country": "us",
+      "screens": [
+        "sf_sport_baseball.png",
+        "sf_sport_basketball.png",
+        "sf_sport_football.png",
+        "sf_sport_hockey.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_logical_living",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Logical Living — green стартап",
+        "en": "Logical Living — green startup"
+      },
+      "description": {
+        "ru": "Logical Living — это стартап, который хочет помочь людям жить более экологично.",
+        "en": "Logical Living is a startup that wants to make it easy for people to live more green."
+      },
+      "stack": [
+        "js",
+        "php",
+        "codeigniter",
+        "mysql",
+        "git"
+      ],
+      "from": "2014-01",
+      "to": "2014-12",
+      "fromYear": 2014,
+      "toYear": 2014,
+      "current": false,
+      "url": "https://logical-living.com",
+      "short": "Logical Living",
+      "country": "us",
+      "screens": [
+        "sf_logical_living.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_proctor_u",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "ProctorU, экзаменационная платформа",
+        "en": "ProctorU, proctoring platform"
+      },
+      "description": {
+        "ru": "HigherNext — платформа для академического тестирования, лицензирование инновационного решения. (администрирование тестов, онлайн-прокторинг, сертификация) к существующим тестам и сертификатам. Флагманский продукт — это стандартизированный экзамен по деловым навыкам, который позволяет кандидатам на работу начального уровня демонстрировать работодателям свои навыки в ключевых предметных областях бизнеса единообразным и измеримым образом.",
+        "en": "HigherNext is an testing platform for academic testing, licensing it\"s innovative solution (test administration, online proctoring, certification) to existing tests and certifications. The flagship product is a standardized business skills exam, which enables entry level job applicants to demonstrate their skills in key business subject areas in a uniform and measurable way to employers."
+      },
+      "stack": [
+        "drupal",
+        "mysql",
+        "php",
+        "git"
+      ],
+      "from": "2014-01",
+      "to": "2015-01",
+      "fromYear": 2014,
+      "toYear": 2015,
+      "current": false,
+      "url": null,
+      "short": "ProctorU",
+      "country": "us",
+      "screens": [
+        "sf_proctor_u.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_spa_standard",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "SPA Standard, e-commerce",
+        "en": "SPA Standard, e-commerce"
+      },
+      "description": {
+        "ru": "Spa Standard — это сайт образовательного сообщества с элементами электронной коммерции, несколько платных уровней членства с разными наборами разрешений, интерактивные видео, электронные курсы, подкасты, вебинары и блоги.",
+        "en": "Spa Standard is an educational community site with e-commerce elements, several paid membership levels with different sets of permissions, interactive videos, E-courses, podcasts, webinars and blogs."
+      },
+      "stack": [
+        "php",
+        "drupal",
+        "grunt",
+        "sass",
+        "jquery",
+        "mysql",
+        "git"
+      ],
+      "from": "2014-01",
+      "to": "2016-01",
+      "fromYear": 2014,
+      "toYear": 2016,
+      "current": false,
+      "url": null,
+      "short": "SPA Standard",
+      "country": "us",
+      "screens": [
+        "sf_spa-standard.png"
+      ],
+      "featured": false,
+      "needsReview": true
+    },
+    {
+      "key": "sf_bstow",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Bstow, SPA приложение для сборов в благотворительные организации",
+        "en": "Bstow, white labeling SPA for donation to charity organization"
+      },
+      "description": {
+        "ru": "bstow Одностраничное приложение, которое позволяет пользователям делать пожертвования различным некоммерческим организациям, собирая сдачу от своих ежедневных покупок. Пользователи имеют уникальную возможность беспрепятственно делать пожертвования любым благотворительным организациям по своему выбору, привязывая банковские счета к своей учетной записи. Широкий спектр уведомлений по электронной почте позволит пользователю узнать, сколько набралось сдачи и в какую благотворительную организацию пожертвованы эти средства.",
+        "en": "bstow A single page application, which allows users to donate to various non-profits by gathering spare change from their daily purchases. Users have a unique opportunity to seamlessly donate to any charity organizations of their choice by creating accounts and adding bank account. A wide range of email notifications will let user know how much spare change is donated and when they are forwarded to the charity organization of their choice."
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "sails",
+        "mongodb",
+        "pug",
+        "plaidAPI",
+        "stripeAPI",
+        "git"
+      ],
+      "from": "2015-02",
+      "to": "2019-08",
+      "fromYear": 2015,
+      "toYear": 2019,
+      "current": false,
+      "url": "https://bstow.com",
+      "short": "Bstow",
+      "country": "us",
+      "screens": [
+        "sf_bstow.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "sf_frogio",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Frogio, социальная медиа платформа",
+        "en": "Frogio, social media platform"
+      },
+      "description": {
+        "ru": "Социальная медиа платформа построенная вокруг уникальности разных городов",
+        "en": "A social media platform showcasing unique things about your city"
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "mongodb",
+        "jquery",
+        "git",
+        "twitterAPI",
+        "facebookAPI"
+      ],
+      "from": "2015-01",
+      "to": "2016-05",
+      "fromYear": 2015,
+      "toYear": 2016,
+      "current": false,
+      "url": null,
+      "short": "Frogio",
+      "country": "us",
+      "screens": [
+        "sf_frogio.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_higher_next",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Higher Next — экзаменационная платформа (прокторинг)",
+        "en": "Higher Next, proctoring platform"
+      },
+      "description": {
+        "ru": "Комплексная интерактивная справочная система для экзаменационного приложения на Java-апплетах: сбор статистики успешности действий пользователя и обратная связь. Также велась работа над HTML5-системой прокторинга с записью действий, аудио и видео.",
+        "en": "We designed and developed a comprehensive, interactive, masonry-style help system for a Java applet-based proctoring app. The system collects stats about client actions success/failure and allows to submit feedback. We are currently working on HTML5-based proctoring system that records user actions, audio and video."
+      },
+      "stack": [
+        "js",
+        "php",
+        "codeigniter",
+        "mysql",
+        "git"
+      ],
+      "from": "2015-01",
+      "to": "2016-01",
+      "fromYear": 2015,
+      "toYear": 2016,
+      "current": false,
+      "url": null,
+      "short": "Higher Next",
+      "country": "us",
+      "screens": [
+        "sf_higher_next.png"
+      ],
+      "featured": false,
+      "needsReview": true
+    },
+    {
+      "key": "sf_maeus",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Maeus, сервис для музыкантов",
+        "en": "Maeus, service for musicians"
+      },
+      "description": {
+        "ru": "Maeus — это музыкальное приложение, которое помогает людям находить новых исполнителей. Он проигрывает случайные треки и скрывает информацию о музыкантах для непредвзятого суждения о музыке.",
+        "en": "Maeus is a music app that helps people discover new artists. It plays random tracks and hides information about musicians for an unbiased judgement on the music."
+      },
+      "stack": [
+        "python",
+        "django",
+        "mongodb",
+        "nginx",
+        "angular",
+        "less",
+        "git"
+      ],
+      "from": "2015-01",
+      "to": "2016-01",
+      "fromYear": 2015,
+      "toYear": 2016,
+      "current": false,
+      "url": null,
+      "short": "Maeus",
+      "country": "us",
+      "screens": [
+        "sf_maeus.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_dlux",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Dlux SaaS платформа",
+        "en": "Dlux SaaS platform"
+      },
+      "description": {
+        "ru": "SaaS для управления освещением зданий для компании Dlux. Компания предлагает прогрессивные решения для освещения, ориентированные на здоровье, для дома и бизнеса. услуги от анализа и проектирования до внедрения и обслуживания.",
+        "en": "Building lighting management SaaS for Dlux company. It delivers progressive health-driven lighting solutions for home and business purposes, services from analysis & design to implementation & maintenance."
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "sails",
+        "mongodb",
+        "angular",
+        "less",
+        "bootstrap",
+        "grunt",
+        "git"
+      ],
+      "from": "2016-01",
+      "to": "2017-01",
+      "fromYear": 2016,
+      "toYear": 2017,
+      "current": false,
+      "url": null,
+      "short": "Dlux",
+      "country": "us",
+      "screens": [
+        "sf_dlux.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_spark",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Spark DSG, сайт компании",
+        "en": "Spark DSG, company site"
+      },
+      "description": {
+        "ru": "Spark DSG — это команда опытных дизайнеров и информационных архитекторов, специализирующихся на потребительском опыте в Интернете. для региональных, национальных и международных брендов.",
+        "en": "Spark DSG is a team of experienced designers and information architects who specialize in online consumer experiences for regional, national and international brands."
+      },
+      "stack": [
+        "js",
+        "php",
+        "wordpress"
+      ],
+      "from": "2016-01",
+      "to": "2017-01",
+      "fromYear": 2016,
+      "toYear": 2017,
+      "current": false,
+      "url": "https://sparkdsg.com/",
+      "short": "Spark DSG",
+      "country": "us",
+      "screens": [
+        "sf_sparkdsg.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "sf_united_air",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "United Airline Simulator",
+        "en": "United Airline Simulator"
+      },
+      "description": {
+        "ru": "Симулятор United Airline. Когда крупной американской авиакомпании потребовалось пересмотреть свою внутреннюю систему обучения, они сотрудничали со Speed & Function для создания тренировочной симуляции на базе iPad. Их существующая тренировочная платформа постоянно зависала, что приводило к переносу тренировок. Наше решение — мы разработали интерфейсный симулятор учебной платформы, чтобы вернуть их процесс адаптации в нужное русло.",
+        "en": "United Airline Simulator. When a major US airline needed to overhaul their internal training system, they partnered with Speed & Function to create an ipad-based training simulation. Their existing training platform crashed constantly, resulting in rescheduled trainings. Our solution — we developed a front-end based simulator of the training platform to get their on-boarding process back on track."
+      },
+      "stack": [
+        "ts",
+        "js",
+        "angular",
+        "d3",
+        "sass",
+        "git",
+        "protractor"
+      ],
+      "from": "2016-01",
+      "to": "2018-12",
+      "fromYear": 2016,
+      "toYear": 2018,
+      "current": false,
+      "url": null,
+      "short": "UnitedAir Simulator",
+      "country": "us",
+      "screens": [
+        "sf_united_air.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "sf_yadsa",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "YADSA, Возможность заработать Bitcoins за участие в платных опросах",
+        "en": "YADSA, Participation in paid surveys, and get Bitcoins"
+      },
+      "description": {
+        "ru": "Игра с возможностью заработать биткойны. Суть игры в том чтобы получить много биткойнов и обналичить их! Но на самом деле смысл игры в том, чтобы заставить людей сказать вам настоящую правду. В ЯДСа вы можете анонимно задавать вопросы знакомым людям. Вы можете спросить их, на что у вас есть ответы или может быть, что-то более сложное... Вы можете запросить изображение, видео или местоположение.",
+        "en": "You play for real Bitcoin. The point of the game is to get a lot of Bitcoin and cash out! But really, the point of the game is to get people to tell you the real truth. In YaDSa, you can anonymously ask questions of people you know. You can ask them to which you have the answers (ex: \"What's 14 + 17?\"). Or maybe something a bit more challenging... You can ask for a Picture or a Video or a Location. Or just some random text. It's up to you."
+      },
+      "stack": [
+        "js",
+        "ionic",
+        "git"
+      ],
+      "from": "2016-03",
+      "to": "2016-09",
+      "fromYear": 2016,
+      "toYear": 2016,
+      "current": false,
+      "url": "https://apkpure.com/yadsa-digital-service-market/com.zelantsoft.yadsa",
+      "short": "YADSA",
+      "country": "us",
+      "screens": [
+        "sf_yadsa.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "bh_magicflix",
+      "group": "Black Horse Team, 2018–2022",
+      "title": {
+        "ru": "MagicFlix — видеохостинг для фокусников",
+        "en": "MagicFlix, video hosting for magicians"
+      },
+      "description": {
+        "ru": "Тематическая стриминговая платформа с модулями управления пользователями, управления контентом, управления подписками и регулярные платежи, биллинг, модуль ввода вывода средств, сбор статистики, модуль рассылки, система обращений от пользователей, модуль отчетов",
+        "en": "Thematic video streaming platform with modules for user management, content management, subscriptions and recurring payments, billing, input-output module, statistics collection, mailing module, system of requests from users, reporting module"
+      },
+      "stack": [
+        "js",
+        "php",
+        "lua",
+        "laravel",
+        "mysql",
+        "react",
+        "redux",
+        "reduxsaga",
+        "docker",
+        "gitlab",
+        "ffmpeg",
+        "redis",
+        "nginx",
+        "git",
+        "stripeAPI",
+        "twilioAPI",
+        "mailchimpAPI",
+        "cloudflare",
+        "sentry",
+        "graylog",
+        "prometheus",
+        "grafana"
+      ],
+      "from": "2018-01",
+      "to": "2020-01",
+      "fromYear": 2018,
+      "toYear": 2020,
+      "current": false,
+      "url": null,
+      "short": "MagicFlix",
+      "country": "us",
+      "screens": [
+        "bh_magicflix.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "sf_int_redmine_plugin",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Redmine-плагин интеграции учёта времени",
+        "en": "Time tracking integration Redmine plugin"
+      },
+      "description": {
+        "ru": "Внутренний проект, плагин для redmine, добавляющий веб хуки на события логирования времени и других манипуляций с затреканными часами",
+        "en": "Internel project, redmine plugin, adding web hooks for time logging events and other manipulations with time entries"
+      },
+      "stack": [
+        "ruby",
+        "rubyonrails",
+        "redmineAPI",
+        "git",
+        "gitlab"
+      ],
+      "from": "2018-01",
+      "to": "2018-12",
+      "fromYear": 2018,
+      "toYear": 2018,
+      "current": false,
+      "url": null,
+      "short": "Redmine plugin",
+      "country": "us",
+      "screens": [
+        "sf_int_redmine_plugin.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "bh_media_morph",
+      "group": "Black Horse Team, 2018–2022",
+      "title": {
+        "ru": "Media Morph, сервис пакетной видеообработки",
+        "en": "Media Morph, batch media transform service"
+      },
+      "description": {
+        "ru": "Сервис по автоматизированной обработке видеофайлов, Система позволяет создавать шаблоны обработки видео с помощью ffmpeg. Пользователь привязывал к аккаунту свои s3 бакеты для входящих и обработанных данных, выбирал или создавал свой шаблон обработки. Сервис контролировал входящие бакеты, и при появлении файла использовал доступный или запускал новый es2 инстанс с настроенным по шаблону ffmpeg воркером. По окончании результаты отправляются в бакет пользователя.",
+        "en": "Service for automatic processing of video files, The system allows you to create templates for video processing using the Web interface translated into ffmpeg scripts. User linked to account own s3 buckets for incoming and processed data, chose or created your own processing template. The service controlled incoming buckets, and when mixing files used an available or launched a new es2 instance with a worker configured according to the ffmpeg template. As a result, the results are sent to the user's bucket."
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "actionhero",
+        "docker",
+        "amazons3",
+        "awslambda",
+        "amazonec2API",
+        "ffmpeg",
+        "bash",
+        "vue",
+        "tailwindcss",
+        "git",
+        "gitlab",
+        "sentry"
+      ],
+      "from": "2019-05",
+      "to": "2020-01",
+      "fromYear": 2019,
+      "toYear": 2020,
+      "current": false,
+      "url": null,
+      "short": "Media Morph",
+      "country": "us",
+      "screens": [
+        "bh_media_morph.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "bh_rhino",
+      "group": "Black Horse Team, 2018–2022",
+      "title": {
+        "ru": "Rhino, мобильная стриминговая платформа",
+        "en": "Rhino, mobile streaming platform"
+      },
+      "description": {
+        "ru": "MVP стриминговой платформы, Кабинет пользователя, аудио и видео посты, поиск, подписка, лайки, чат, видео стриминг через мобильное приложение, админка, статистика, отчеты",
+        "en": "MVP of the streaming platform, User account, audio and video posts, search, subscription, likes, chat, video streaming through a mobile application, admin panel, statistics, reports"
+      },
+      "stack": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "amazons3",
+        "awslambda",
+        "rabbitmq",
+        "twilioAPI",
+        "facebookAPI",
+        "twitterAPI",
+        "instagramAPI",
+        "antmediaAPI"
+      ],
+      "from": "2019-11",
+      "to": "2021-01",
+      "fromYear": 2019,
+      "toYear": 2021,
+      "current": false,
+      "url": null,
+      "short": "Rhino",
+      "country": "us",
+      "screens": [
+        "bh_rhino.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "sf_int_aggregation",
+      "group": "SpeedAndFunctions, 2013–2020",
+      "title": {
+        "ru": "Расчет доходности компании/проектов/сотрудников",
+        "en": "Calculation of profitability of the company/projects/employees"
+      },
+      "description": {
+        "ru": "Внутренняя система мониторинга прибыльности компании в разрезе (подразделение / проект / сотрудник). Система консолидировала данные из разных используемых компанией сервисов отвечающих за разные аспекты бизнеса. Типа планирование людских ресурсов, управление проектами, трекер задач, персональные расчеты, расчеты с клиентами, затраты на офисы и т.д.",
+        "en": "Internal system for monitoring the profitability of the company in the context (division / project / employee). The system consolidated data from different services used by the company responsible for different aspects of the business. Types of human resources planning, project management, task tracker, personal accounts, accounts with clients, office costs, etc."
+      },
+      "stack": [
+        "mongodb",
+        "graphql",
+        "apollographql",
+        "redmineAPI",
+        "git",
+        "gitlab",
+        "crm API",
+        "hrm API",
+        "google docs API",
+        "google auth API"
+      ],
+      "from": "2019-01",
+      "to": "2019-10",
+      "fromYear": 2019,
+      "toYear": 2019,
+      "current": false,
+      "url": null,
+      "short": "Profitability",
+      "country": "us",
+      "screens": [
+        "sf_profitability.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "sollers",
+      "group": "Sollers Technology, 2020–2021",
+      "title": {
+        "ru": "B2B/B2C-платформа лизинга автомобилей для дилерских центров",
+        "en": "B2B/B2C vehicle leasing platform"
+      },
+      "description": {
+        "ru": "Занимался разработкой и внедрением сервиса расчета тарифа для лизинга, а также сервиса для обмена сообщениями с клиентами, помогал в разработке фронта.",
+        "en": "I was engaged in the development and implementation of a service for calculating the tariff for leasing, as well as a service for messaging with clients, and also helped in the development of the frontend."
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "nginx",
+        "postgresql",
+        "googleAPI",
+        "express",
+        "socketIo",
+        "vue",
+        "docker",
+        "k8s",
+        "helm",
+        "git",
+        "gitlab",
+        "rxjs",
+        "ramda"
+      ],
+      "from": "2020-01",
+      "to": "2021-11",
+      "fromYear": 2020,
+      "toYear": 2021,
+      "current": false,
+      "url": null,
+      "short": "Tariff calculator",
+      "country": "ru",
+      "screens": [
+        "sollers.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "bh_novi",
+      "group": "Black Horse Team, 2018–2022",
+      "title": {
+        "ru": "Novi — реферальная платформа с распределением выплат по дереву участников",
+        "en": "Novi, referral payout platform"
+      },
+      "description": {
+        "ru": "Платформа для построения многоуровневой реферальной сети, с гибко настраиваемой системой распределения зашедших средств по дереву участников",
+        "en": "A platform for building a multi-level referral network, with a flexibly customizable system for distributing input funds according to the tree of participants"
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "twilioAPI",
+        "express",
+        "docker",
+        "postgresql",
+        "d3",
+        "react",
+        "qiwiAPI",
+        "sentry",
+        "pug",
+        "ramda",
+        "rxjs",
+        "socketIo",
+        "jest"
+      ],
+      "from": "2020-01",
+      "to": "2020-12",
+      "fromYear": 2020,
+      "toYear": 2020,
+      "current": false,
+      "url": null,
+      "short": "Novi",
+      "country": "ru",
+      "screens": [
+        "bh_novi.png"
+      ],
+      "featured": true,
+      "needsReview": true
+    },
+    {
+      "key": "bh_sirus_cams",
+      "group": "Black Horse Team, 2018–2022",
+      "title": {
+        "ru": "Верхнеуровневое API для оборудования",
+        "en": "Top level hardware control API"
+      },
+      "description": {
+        "ru": "Сервис позволяющий использовать железо разных производителей по единому контракту. Часть более крупного проекта по автоматизации жилых комплексов. Во время работы над проектом встала проблема при интеграции железа (камеры с системой распознавания номеров, вызывные панели) от разных производителей вызванная особенностями реализации одной и той же функциональности. Как решение был разработан сервис предоставляющий единый API для управления аналогичным оборудованием от разных производителей. Также общим интерфейсом была обернута система событий генерируемых оборудованием",
+        "en": "A service that allows you to use hardware from different manufacturers under a single contract. Part of a larger residential automation project. During the work on the project, a problem arose when integrating equipment (cameras with number recognition system, outdoor panels) from different vendors caused by the peculiarities of the implementation of the same functionality. As a solution, a service was developed that provides a single API for managing similar equipment from different manufacturers. Also, a system of events generated by equipment was wrapped in a common interface."
+      },
+      "stack": [
+        "js",
+        "nodejs",
+        "koa",
+        "git",
+        "gitlab",
+        "docker",
+        "rabbitmq",
+        "ramda"
+      ],
+      "from": "2020-01",
+      "to": "2021-11",
+      "fromYear": 2020,
+      "toYear": 2021,
+      "current": false,
+      "url": null,
+      "short": "Hardware project",
+      "country": "ru",
+      "screens": [
+        "bh_sirus_cams.png"
+      ],
+      "featured": false,
+      "needsReview": false
+    },
+    {
+      "key": "potok",
+      "group": "Potok-Digital, 2021–2022",
+      "title": {
+        "ru": "B2C-сервис кредитования (инвестиционная платформа)",
+        "en": "B2C lending service (investment platform)"
+      },
+      "description": {
+        "ru": "Инвестиционная платформа. Работал в команде из 6ти человек над сервисами проекта отвечающими за \"кабинета инвестора\", в основном занимался переписыванием легаси кода на TS, а также разработкой новых фич.",
+        "en": "Investment platform. Worked in a team of 6 people on project services that responsible for the \"investor's office\", was engaged in rewriting legacy code on TS, as well as developing new features."
+      },
+      "stack": [
+        "js",
+        "ts",
+        "postgresql",
+        "nodejs",
+        "nginx",
+        "jest",
+        "koa",
+        "vue",
+        "docker",
+        "kafka",
+        "k8s"
+      ],
+      "from": "2021-11",
+      "to": "2022-09",
+      "fromYear": 2021,
+      "toYear": 2022,
+      "current": false,
+      "url": null,
+      "short": "Potok",
+      "country": "ru",
+      "screens": [
+        "potok.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "bh_printer_monitor",
+      "group": "Black Horse Team, 2018–2022",
+      "title": {
+        "ru": "Система удалённого мониторинга принтеров",
+        "en": "Remote printers monitoring platform"
+      },
+      "description": {
+        "ru": "Система удаленного мониторинга состояния принтеров для компании по их обслуживанию. Система состоит из центрального сервера и сети мониторов. Каждый монитор представлял из себя одноплантый ARM микрокомпьютер (OrangePiZero) под управлением Raspberry Pi Debian, GSM модем и helthcheck модуль упакованные в небольшой корпус. Модуль подключался к питанию и локальной сети (Eth./WiFi) и осуществлял мониторинг основных показателей находящихся в доступности по сети принтеров по протоколу SNMP, а именно чернил, тонера бумаги, состояние ошибки Принтера и параметры локальной сети в которой находится монитор, задавались удаленно с центрального сервера. Также на сервере был поднят VPN по которому с ним соединялись мониторы и сбрасывали актуальную информацию. Целью проекта была оптимизация процессов, логистики, профилактика проблем, минимизация простоя и возможность более точного и качественного планирования закупок расходных материалов и профилактического обслуживания. UI часть состояла из модуля управления мониторами (добавление новых, настройка принтеров и доступов) и модуля мониторинга для отображении актуальной картины состояния сети (дашборд, лог и карта)",
+        "en": "A system for remote monitoring of printer status for a printer maintenance company. The system consists of a central server and a network of monitors. Each monitor was a single-plane ARM microcomputer (OrangePiZero) running a Raspberry Pi Debian, a GSM modem and a helthcheck module packed into a small case. The module was connected to power and a local network (Eth./WiFi) and monitored the main indicators of network-accessible printers using the SNMP protocol, namely ink, paper toner, error status The printer and the parameters of the local network in which the monitor is located were set remotely from the central server. VPN was also raised on the server through which monitors were connected to it and reset the current information. The aim of the project was to optimize processes, logistics, prevent problems, minimize downtime and the ability to better plan consumables procurement and preventive maintenance. The UI part consisted of a monitor control module (adding new ones, setting up printers and accesses) and a monitoring module to display an up-to-date picture of the network status (dashboard, log and map)"
+      },
+      "stack": [
+        "js",
+        "express",
+        "hasura",
+        "graphql",
+        "postgresql",
+        "leaflet",
+        "mapboxAPI",
+        "vue",
+        "apollographql",
+        "IoT",
+        "c",
+        "bash",
+        "SNMP",
+        "sentry"
+      ],
+      "from": "2021-01",
+      "to": "2021-12",
+      "fromYear": 2021,
+      "toYear": 2021,
+      "current": false,
+      "url": null,
+      "short": "Printer monitor",
+      "country": "ru",
+      "screens": [
+        "bh_printers.png"
+      ],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "atlas_call_center",
+      "group": "Atlas (Минск), 2022–2023",
+      "title": {
+        "ru": "Автоматизация call-центра и система сбора обращений пассажиров",
+        "en": "Call-center automation and passenger feedback system"
+      },
+      "description": {
+        "ru": "Автоматизация call-центра, внедрение современной системы сбора и анализа обращений пассажиров и её интеграция с системой телефонии.",
+        "en": "Call-center automation: implementation of a modern passenger feedback collection and analysis system integrated with telephony."
+      },
+      "stack": [],
+      "from": "2022-10",
+      "to": "2023-10",
+      "fromYear": 2022,
+      "toYear": 2023,
+      "current": false,
+      "url": "https://atlasbus.by/",
+      "short": "Atlas Call Center",
+      "country": "by",
+      "screens": [],
+      "featured": true,
+      "needsReview": true
+    },
+    {
+      "key": "cirus_avtovse",
+      "group": "Сайрус (Cirus), 2022–наст. время",
+      "title": {
+        "ru": "Магазин автозапчастей «Автовсё»",
+        "en": "Avtovsyo auto parts online store"
+      },
+      "description": {
+        "ru": "Интернет-магазин автозапчастей «Автовсё»: товарная база ~100 000 наименований (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD).",
+        "en": "Auto parts online store Avtovsyo: catalogue of ~100,000 items (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD)."
+      },
+      "stack": [
+        "nodejs",
+        "nestjs",
+        "vue",
+        "docker-swarm",
+        "elasticsearch",
+        "ci-cd"
+      ],
+      "from": "2022-10",
+      "to": null,
+      "fromYear": 2022,
+      "toYear": null,
+      "current": true,
+      "url": null,
+      "short": "Автовсё",
+      "country": "ru",
+      "screens": [],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "cirus_greenwood",
+      "group": "Сайрус (Cirus), 2022–наст. время",
+      "title": {
+        "ru": "Платформа управления жилым комплексом (девелопер Greenwood)",
+        "en": "Residential complex management platform (Greenwood developer)"
+      },
+      "description": {
+        "ru": "Платформа умного дома / управления жилым комплексом для девелопера Greenwood: выросла с 2 домов в одном комплексе до 13 ЖК (~5 000 квартир). Интеграция инженерного и слаботочного оборудования, система управления парковками и паркингами, интеграция с бухгалтерией застройщика Greenwood.",
+        "en": "Smart home / residential complex management platform for the Greenwood developer: grew from 2 buildings in one complex to 13 residential complexes (~5,000 apartments). Integration of engineering and low-current equipment, parking management system and integration with Greenwood accounting."
+      },
+      "stack": [
+        "nodejs",
+        "nestjs",
+        "vue",
+        "kubernetes",
+        "docker-swarm",
+        "elasticsearch",
+        "ci-cd"
+      ],
+      "from": "2022-10",
+      "to": null,
+      "fromYear": 2022,
+      "toYear": null,
+      "current": true,
+      "url": null,
+      "short": "Greenwood",
+      "country": "ru",
+      "screens": [],
+      "featured": true,
+      "needsReview": false
+    },
+    {
+      "key": "atlas_mvd",
+      "group": "Atlas (Минск), 2022–2023",
+      "title": {
+        "ru": "Система информационного обмена с МВД Беларуси и мониторинга пассажиропотока",
+        "en": "Data exchange system with the Ministry of Internal Affairs of Belarus and passenger flow monitoring"
+      },
+      "description": {
+        "ru": "Разработка и внедрение системы взаимодействия с МВД Беларуси для оперативного обмена информацией и мониторинга потока пассажиров.",
+        "en": "Development and implementation of a data exchange system with the Ministry of Internal Affairs of Belarus for prompt information exchange and passenger flow monitoring."
+      },
+      "stack": [],
+      "from": "2022-10",
+      "to": "2023-10",
+      "fromYear": 2022,
+      "toYear": 2023,
+      "current": false,
+      "url": "https://atlasbus.by/",
+      "short": "Atlas МВД",
+      "country": "by",
+      "screens": [],
+      "featured": true,
+      "needsReview": true
+    },
+    {
+      "key": "cirus_zammad",
+      "group": "Сайрус (Cirus), 2022–наст. время",
+      "title": {
+        "ru": "Система приёма и обработки заявок ЖК (Zammad + АТС + LLM TTS)",
+        "en": "Residential complex ticket & request system (Zammad + PBX + LLM TTS)"
+      },
+      "description": {
+        "ru": "Система приёма и обработки заявок для жилого комплекса (абонентская база ~50 000 квартир). Внедрение и доработка на базе Zammad, интеграция с АТС, автоматическая регистрация заявок и управление оповещениями с голосовым сообщением до подъёма трубки (например, о ремонтных работах и отключении горячей воды). В продакшене внедрён LLM-модуль синтеза речи (TTS) для озвучивания сообщений на звонке.",
+        "en": "Request and ticketing system for a residential complex (subscriber base ~50,000 apartments). Implementation and customization based on Zammad, PBX integration, automatic ticket registration and notification management with voice messages delivered before the call is answered (e.g. about repair works or hot water outages). A production LLM-based text-to-speech (TTS) module was introduced for voice announcements during calls."
+      },
+      "stack": [
+        "zammad",
+        "llm",
+        "tts",
+        "telephony"
+      ],
+      "from": "2022-10",
+      "to": null,
+      "fromYear": 2022,
+      "toYear": null,
+      "current": true,
+      "url": null,
+      "short": "Zammad / TTS",
+      "country": "ru",
+      "screens": [],
+      "featured": true,
+      "needsReview": false
+    }
+  ],
+  "technologies": {
+    "js": {
+      "tag": "js",
+      "label": "JavaScript",
+      "count": 24,
+      "icon": "js.svg"
+    },
+    "git": {
+      "tag": "git",
+      "label": "Git",
+      "count": 19,
+      "icon": "git.svg"
+    },
+    "php": {
+      "tag": "php",
+      "label": "PHP",
+      "count": 13,
+      "icon": "php.svg"
+    },
+    "mysql": {
+      "tag": "mysql",
+      "label": "MySQL",
+      "count": 12,
+      "icon": "mysql.svg"
+    },
+    "nodejs": {
+      "tag": "nodejs",
+      "label": "Node.js",
+      "count": 12,
+      "icon": "nodejs.svg"
+    },
+    "1c": {
+      "tag": "1c",
+      "label": "1С",
+      "count": 8,
+      "icon": "1c.svg"
+    },
+    "mongodb": {
+      "tag": "mongodb",
+      "label": "MongoDB",
+      "count": 8,
+      "icon": "mongodb.svg"
+    },
+    "docker": {
+      "tag": "docker",
+      "label": "Docker",
+      "count": 6,
+      "icon": "docker.svg"
+    },
+    "gitlab": {
+      "tag": "gitlab",
+      "label": "GitLab",
+      "count": 6,
+      "icon": "gitlab.svg"
+    },
+    "jquery": {
+      "tag": "jquery",
+      "label": "jQuery",
+      "count": 6,
+      "icon": "jquery.svg"
+    },
+    "vue": {
+      "tag": "vue",
+      "label": "Vue",
+      "count": 6,
+      "icon": "vue.svg"
+    },
+    "express": {
+      "tag": "express",
+      "label": "Express",
+      "count": 5,
+      "icon": "express.svg"
+    },
+    "mercurial": {
+      "tag": "mercurial",
+      "label": "Mercurial",
+      "count": 5,
+      "icon": "mercurial.svg"
+    },
+    "nginx": {
+      "tag": "nginx",
+      "label": "Nginx",
+      "count": 5,
+      "icon": "nginx.svg"
+    },
+    "bash": {
+      "tag": "bash",
+      "label": "Bash",
+      "count": 4,
+      "icon": "bash.svg"
+    },
+    "facebookAPI": {
+      "tag": "facebookAPI",
+      "label": "Facebook API",
+      "count": 4,
+      "icon": "facebookAPI.svg"
+    },
+    "postgresql": {
+      "tag": "postgresql",
+      "label": "PostgreSQL",
+      "count": 4,
+      "icon": "postgresql.svg"
+    },
+    "sentry": {
+      "tag": "sentry",
+      "label": "Sentry",
+      "count": 4,
+      "icon": "sentry.svg"
+    },
+    "svn": {
+      "tag": "svn",
+      "label": "SVN",
+      "count": 4,
+      "icon": "svn.svg"
+    },
+    "twitterAPI": {
+      "tag": "twitterAPI",
+      "label": "Twitter API",
+      "count": 4,
+      "icon": "twitterAPI.svg"
+    },
+    "angular": {
+      "tag": "angular",
+      "label": "Angular",
+      "count": 3,
+      "icon": "angular.svg"
+    },
+    "c": {
+      "tag": "c",
+      "label": "C",
+      "count": 3,
+      "icon": "c.svg"
+    },
+    "css": {
+      "tag": "css",
+      "label": "CSS",
+      "count": 3,
+      "icon": "css.svg"
+    },
+    "d3": {
+      "tag": "d3",
+      "label": "D3",
+      "count": 3,
+      "icon": "d3.svg"
+    },
+    "ffmpeg": {
+      "tag": "ffmpeg",
+      "label": "FFmpeg",
+      "count": 3,
+      "icon": "ffmpeg.svg"
+    },
+    "less": {
+      "tag": "less",
+      "label": "Less",
+      "count": 3,
+      "icon": "less.svg"
+    },
+    "mssql": {
+      "tag": "mssql",
+      "label": "MS SQL",
+      "count": 3,
+      "icon": "mssql.svg"
+    },
+    "rabbitmq": {
+      "tag": "rabbitmq",
+      "label": "RabbitMQ",
+      "count": 3,
+      "icon": "rabbitmq.svg"
+    },
+    "ramda": {
+      "tag": "ramda",
+      "label": "Ramda",
+      "count": 3,
+      "icon": "ramda.svg"
+    },
+    "sails": {
+      "tag": "sails",
+      "label": "Sails.js",
+      "count": 3,
+      "icon": "sails.svg"
+    },
+    "symfony": {
+      "tag": "symfony",
+      "label": "Symfony",
+      "count": 3,
+      "icon": "symfony.svg"
+    },
+    "turbovision": {
+      "tag": "turbovision",
+      "label": "Turbo Vision",
+      "count": 3,
+      "icon": "turbovision.svg"
+    },
+    "twilioAPI": {
+      "tag": "twilioAPI",
+      "label": "Twilio API",
+      "count": 3,
+      "icon": "twilioAPI.svg"
+    },
+    "underscore": {
+      "tag": "underscore",
+      "label": "Underscore.js",
+      "count": 3,
+      "icon": "underscore.svg"
+    },
+    "amazons3": {
+      "tag": "amazons3",
+      "label": "Amazon S3",
+      "count": 2,
+      "icon": "amazons3.svg"
+    },
+    "apollographql": {
+      "tag": "apollographql",
+      "label": "Apollo GraphQL",
+      "count": 2,
+      "icon": "apollographql.svg"
+    },
+    "awslambda": {
+      "tag": "awslambda",
+      "label": "AWS Lambda",
+      "count": 2,
+      "icon": "awslambda.svg"
+    },
+    "bootstrap": {
+      "tag": "bootstrap",
+      "label": "Bootstrap",
+      "count": 2,
+      "icon": "bootstrap.svg"
+    },
+    "ci-cd": {
+      "tag": "ci-cd",
+      "label": "CI/CD",
+      "count": 2,
+      "icon": "githubactions.svg"
+    },
+    "codeigniter": {
+      "tag": "codeigniter",
+      "label": "CodeIgniter",
+      "count": 2,
+      "icon": "codeigniter.svg"
+    },
+    "dBase3": {
+      "tag": "dBase3",
+      "label": "dBase III",
+      "count": 2,
+      "icon": "dBase3.svg"
+    },
+    "docker-swarm": {
+      "tag": "docker-swarm",
+      "label": "Docker Swarm",
+      "count": 2,
+      "icon": "docker.svg"
+    },
+    "drupal": {
+      "tag": "drupal",
+      "label": "Drupal",
+      "count": 2,
+      "icon": "drupal.svg"
+    },
+    "elasticsearch": {
+      "tag": "elasticsearch",
+      "label": "Elasticsearch",
+      "count": 2,
+      "icon": "elasticsearch.svg"
+    },
+    "googleAPI": {
+      "tag": "googleAPI",
+      "label": "Google API",
+      "count": 2,
+      "icon": "googleAPI.svg"
+    },
+    "graphql": {
+      "tag": "graphql",
+      "label": "GraphQL",
+      "count": 2,
+      "icon": "graphql.svg"
+    },
+    "grunt": {
+      "tag": "grunt",
+      "label": "Grunt",
+      "count": 2,
+      "icon": "grunt.svg"
+    },
+    "html": {
+      "tag": "html",
+      "label": "HTML",
+      "count": 2,
+      "icon": "html.svg"
+    },
+    "jest": {
+      "tag": "jest",
+      "label": "Jest",
+      "count": 2,
+      "icon": "jest.svg"
+    },
+    "koa": {
+      "tag": "koa",
+      "label": "Koa",
+      "count": 2,
+      "icon": "koa.svg"
+    },
+    "k8s": {
+      "tag": "k8s",
+      "label": "Kubernetes",
+      "count": 2,
+      "icon": "kubernetes.svg"
+    },
+    "nestjs": {
+      "tag": "nestjs",
+      "label": "NestJS",
+      "count": 2,
+      "icon": "nestjs.svg"
+    },
+    "pug": {
+      "tag": "pug",
+      "label": "Pug",
+      "count": 2,
+      "icon": "pug.svg"
+    },
+    "react": {
+      "tag": "react",
+      "label": "React",
+      "count": 2,
+      "icon": "react.svg"
+    },
+    "redis": {
+      "tag": "redis",
+      "label": "Redis",
+      "count": 2,
+      "icon": "redis.svg"
+    },
+    "redmineAPI": {
+      "tag": "redmineAPI",
+      "label": "Redmine API",
+      "count": 2,
+      "icon": "redmineAPI.svg"
+    },
+    "rxjs": {
+      "tag": "rxjs",
+      "label": "RxJS",
+      "count": 2,
+      "icon": "rxjs.svg"
+    },
+    "sass": {
+      "tag": "sass",
+      "label": "Sass",
+      "count": 2,
+      "icon": "sass.svg"
+    },
+    "socketIo": {
+      "tag": "socketIo",
+      "label": "Socket.IO",
+      "count": 2,
+      "icon": "socketIo.svg"
+    },
+    "stripeAPI": {
+      "tag": "stripeAPI",
+      "label": "Stripe API",
+      "count": 2,
+      "icon": "stripeAPI.svg"
+    },
+    "ts": {
+      "tag": "ts",
+      "label": "TypeScript",
+      "count": 2,
+      "icon": "ts.svg"
+    },
+    "vagrant": {
+      "tag": "vagrant",
+      "label": "Vagrant",
+      "count": 2,
+      "icon": "vagrant.svg"
+    },
+    "actionhero": {
+      "tag": "actionhero",
+      "label": "ActionHero",
+      "count": 1,
+      "icon": "actionhero.svg"
+    },
+    "aeroflotAPI": {
+      "tag": "aeroflotAPI",
+      "label": "Aeroflot API",
+      "count": 1,
+      "icon": "aeroflotAPI.svg"
+    },
+    "amazonec2API": {
+      "tag": "amazonec2API",
+      "label": "Amazon EC2 API",
+      "count": 1,
+      "icon": "amazonec2API.svg"
+    },
+    "antmediaAPI": {
+      "tag": "antmediaAPI",
+      "label": "Ant Media API",
+      "count": 1,
+      "icon": "antmediaAPI.svg"
+    },
+    "apacheBenchmark": {
+      "tag": "apacheBenchmark",
+      "label": "Apache Benchmark",
+      "count": 1,
+      "icon": "apacheBenchmark.svg"
+    },
+    "backbone": {
+      "tag": "backbone",
+      "label": "Backbone.js",
+      "count": 1,
+      "icon": "backbone.svg"
+    },
+    "Bees with machine guns": {
+      "tag": "Bees with machine guns",
+      "label": "Bees with machine guns",
+      "count": 1,
+      "icon": null
+    },
+    "c++": {
+      "tag": "c++",
+      "label": "C++",
+      "count": 1,
+      "icon": "c++.svg"
+    },
+    "cliUtils": {
+      "tag": "cliUtils",
+      "label": "CLI utilities",
+      "count": 1,
+      "icon": "cliUtils.svg"
+    },
+    "cloudflare": {
+      "tag": "cloudflare",
+      "label": "Cloudflare",
+      "count": 1,
+      "icon": "cloudflare.svg"
+    },
+    "codebase": {
+      "tag": "codebase",
+      "label": "CodeBase",
+      "count": 1,
+      "icon": null
+    },
+    "crm API": {
+      "tag": "crm API",
+      "label": "CRM API",
+      "count": 1,
+      "icon": null
+    },
+    "cucumber": {
+      "tag": "cucumber",
+      "label": "Cucumber",
+      "count": 1,
+      "icon": "cucumber.svg"
+    },
+    "Delphi": {
+      "tag": "Delphi",
+      "label": "Delphi",
+      "count": 1,
+      "icon": null
+    },
+    "django": {
+      "tag": "django",
+      "label": "Django",
+      "count": 1,
+      "icon": "django.svg"
+    },
+    "freebsd": {
+      "tag": "freebsd",
+      "label": "FreeBSD",
+      "count": 1,
+      "icon": "freebsd.svg"
+    },
+    "google auth API": {
+      "tag": "google auth API",
+      "label": "Google Auth API",
+      "count": 1,
+      "icon": null
+    },
+    "google docs API": {
+      "tag": "google docs API",
+      "label": "Google Docs API",
+      "count": 1,
+      "icon": null
+    },
+    "grafana": {
+      "tag": "grafana",
+      "label": "Grafana",
+      "count": 1,
+      "icon": "grafana.svg"
+    },
+    "graylog": {
+      "tag": "graylog",
+      "label": "Graylog",
+      "count": 1,
+      "icon": "graylog.svg"
+    },
+    "handlebars": {
+      "tag": "handlebars",
+      "label": "Handlebars",
+      "count": 1,
+      "icon": "handlebars.svg"
+    },
+    "hasura": {
+      "tag": "hasura",
+      "label": "Hasura",
+      "count": 1,
+      "icon": "hasura.svg"
+    },
+    "helm": {
+      "tag": "helm",
+      "label": "Helm",
+      "count": 1,
+      "icon": "helm.svg"
+    },
+    "hrm API": {
+      "tag": "hrm API",
+      "label": "HRM API",
+      "count": 1,
+      "icon": null
+    },
+    "imageMagic": {
+      "tag": "imageMagic",
+      "label": "ImageMagick",
+      "count": 1,
+      "icon": null
+    },
+    "instagramAPI": {
+      "tag": "instagramAPI",
+      "label": "Instagram API",
+      "count": 1,
+      "icon": "instagramAPI.svg"
+    },
+    "ionic": {
+      "tag": "ionic",
+      "label": "Ionic",
+      "count": 1,
+      "icon": "ionic.svg"
+    },
+    "IoT": {
+      "tag": "IoT",
+      "label": "IoT",
+      "count": 1,
+      "icon": "IoT.svg"
+    },
+    "jasmine": {
+      "tag": "jasmine",
+      "label": "Jasmine",
+      "count": 1,
+      "icon": "jasmine.svg"
+    },
+    "jenkins": {
+      "tag": "jenkins",
+      "label": "Jenkins",
+      "count": 1,
+      "icon": "jenkins.svg"
+    },
+    "kafka": {
+      "tag": "kafka",
+      "label": "Kafka",
+      "count": 1,
+      "icon": "kafka.svg"
+    },
+    "kubernetes": {
+      "tag": "kubernetes",
+      "label": "Kubernetes",
+      "count": 1,
+      "icon": "kubernetes.svg"
+    },
+    "laravel": {
+      "tag": "laravel",
+      "label": "Laravel",
+      "count": 1,
+      "icon": "laravel.svg"
+    },
+    "leaflet": {
+      "tag": "leaflet",
+      "label": "Leaflet",
+      "count": 1,
+      "icon": "leaflet.svg"
+    },
+    "llm": {
+      "tag": "llm",
+      "label": "LLM",
+      "count": 1,
+      "icon": null
+    },
+    "lua": {
+      "tag": "lua",
+      "label": "Lua",
+      "count": 1,
+      "icon": "lua.svg"
+    },
+    "magento": {
+      "tag": "magento",
+      "label": "Magento",
+      "count": 1,
+      "icon": "magento.svg"
+    },
+    "mailchimpAPI": {
+      "tag": "mailchimpAPI",
+      "label": "Mailchimp API",
+      "count": 1,
+      "icon": "mailchimpAPI.svg"
+    },
+    "mapboxAPI": {
+      "tag": "mapboxAPI",
+      "label": "Mapbox API",
+      "count": 1,
+      "icon": "mapboxAPI.svg"
+    },
+    "paypalAPI": {
+      "tag": "paypalAPI",
+      "label": "PayPal API",
+      "count": 1,
+      "icon": "paypalAPI.svg"
+    },
+    "plaidAPI": {
+      "tag": "plaidAPI",
+      "label": "Plaid API",
+      "count": 1,
+      "icon": "plaidAPI.svg"
+    },
+    "prometheus": {
+      "tag": "prometheus",
+      "label": "Prometheus",
+      "count": 1,
+      "icon": "prometheus.svg"
+    },
+    "protractor": {
+      "tag": "protractor",
+      "label": "Protractor",
+      "count": 1,
+      "icon": "protractor.svg"
+    },
+    "python": {
+      "tag": "python",
+      "label": "Python",
+      "count": 1,
+      "icon": "python.svg"
+    },
+    "qiwiAPI": {
+      "tag": "qiwiAPI",
+      "label": "QIWI API",
+      "count": 1,
+      "icon": "qiwiAPI.svg"
+    },
+    "redux": {
+      "tag": "redux",
+      "label": "Redux",
+      "count": 1,
+      "icon": "redux.svg"
+    },
+    "reduxsaga": {
+      "tag": "reduxsaga",
+      "label": "Redux Saga",
+      "count": 1,
+      "icon": "reduxsaga.svg"
+    },
+    "ruby": {
+      "tag": "ruby",
+      "label": "Ruby",
+      "count": 1,
+      "icon": "ruby.svg"
+    },
+    "rubyonrails": {
+      "tag": "rubyonrails",
+      "label": "Ruby on Rails",
+      "count": 1,
+      "icon": "rubyonrails.svg"
+    },
+    "SNMP": {
+      "tag": "SNMP",
+      "label": "SNMP",
+      "count": 1,
+      "icon": "SNMP.svg"
+    },
+    "svg": {
+      "tag": "svg",
+      "label": "SVG",
+      "count": 1,
+      "icon": "svg.svg"
+    },
+    "tailwindcss": {
+      "tag": "tailwindcss",
+      "label": "Tailwind CSS",
+      "count": 1,
+      "icon": "tailwindcss.svg"
+    },
+    "tts": {
+      "tag": "tts",
+      "label": "TTS (LLM)",
+      "count": 1,
+      "icon": null
+    },
+    "wordpress": {
+      "tag": "wordpress",
+      "label": "WordPress",
+      "count": 1,
+      "icon": "wordpress.svg"
+    },
+    "zammad": {
+      "tag": "zammad",
+      "label": "Zammad",
+      "count": 1,
+      "icon": null
+    },
+    "telephony": {
+      "tag": "telephony",
+      "label": "Телефония / АТС",
+      "count": 1,
+      "icon": null
+    }
+  },
+  "years": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}

@@ -1,0 +1,895 @@
+meta:
+  version: 0.1-draft
+  updated: '2026-12-29'
+  status: черновик для подтверждения пользователем
+  purpose: Единый источник правды для генерации резюме, сопроводительных писем и откликов
+  sources:
+  - profile/cv_experience.json
+  - profile/cv_projects.json
+  - profile/cv_certificates.json
+  - profile/AndrewButov_CV_2022_en.docx
+  - profile/ButovCV.pdf (старое резюме, PHP, ~2013)
+  - profile/resume_butov_ae_2013.pdf
+  - profile/cert/* (OCR сертификатов 2025–2026)
+  - /home/andrew/Documents/AndrewButov_CV_2025_ru.pdf (актуальное резюме, не лежит в profile/)
+identity:
+  full_name_ru: Бутов Андрей Евгеньевич
+  short_name_ru: Андрей Бутов
+  full_name_en: Andrew Butov
+  birth_date: '1976-10-27'
+  location:
+    city: Симферополь
+    region: Республика Крым
+    country: Россия
+  languages:
+  - language: Русский
+    level: Native
+  - language: Английский
+    level: UpperIntermediate
+    note: по резюме; свободно читает документацию, разговорный — ниже
+contacts:
+  phone: +7 (978) 706-9428
+  email: andrew@butov.online
+  website: https://andrewb76.github.io/cv/
+  portfolio: https://andrewb76.github.io/cv/projects
+  telegram: https://t.me/andrewb76
+  github: https://github.com/andrewb76
+  other:
+  - label: andrew-butov-80b70534
+    url: null
+    note: указано в резюме 2025 без пояснения; уточнить площадку (hh.ru / Хабр Карьера / другое)
+  old_email: andrewb76@gmail.com
+  old_email_note: не использовать в новых резюме и откликах
+positioning:
+  status: черновик, роли и вилка не подтверждены
+  recommended_headline: Backend Team Lead / Senior Backend Engineer (Node.js · NestJS · TypeScript)
+  alternative_headlines:
+  - Senior Full Stack Engineer (Node.js / NestJS + Vue)
+  - Tech Lead / Team Lead Backend
+  summary_ru: 'Backend Team Lead и full-stack инженер с 20+ годами коммерческой разработки (с 1994 года)
+    и более чем 50 реализованными ИТ-проектами. Специализация: Node.js/NestJS, TypeScript, Vue, PostgreSQL/MongoDB/Elasticsearch,
+    Docker/Kubernetes, CI/CD. Прошёл путь от 1С-разработчика и PHP-инженера до тимлида бэкенда: проектирование
+    архитектуры, интеграции с оборудованием и внешними системами, код-ревью, наставничество, Agile/Scrum.
+    Есть опыт автоматизации бизнес-процессов и коммуникации с нетехническими стейкхолдерами; английский
+    — UpperIntermediate.
+
+    '
+  summary_en: 'Backend Team Lead and full-stack engineer with 20+ years of commercial software development
+    experience (since 1994) and 50+ delivered IT projects. Specialised in Node.js/NestJS, TypeScript,
+    Vue, PostgreSQL/MongoDB/Elasticsearch, Docker/Kubernetes and CI/CD. Grew from 1C developer and PHP
+    engineer to backend team lead: architecture design, hardware and third-party integrations, code reviews,
+    mentoring, Agile/Scrum. Experienced in business process automation and cross-functional communication;
+    English — Upper Intermediate.
+
+    '
+  target_roles_proposed:
+  - Backend Team Lead / Tech Lead (Node.js)
+  - Senior Backend Developer (Node.js / NestJS)
+  - Senior Full Stack Developer (Node.js + Vue)
+  target_roles_confirmed: []
+  preferences:
+    format: удалённо
+    relocation: не заполнено
+    salary_min: null
+    salary_target: null
+    currency: null
+    employment_type: не заполнено (ТК РФ / ГПХ / ИП / самозанятость / иностранный контракт)
+    english_environment: не заполнено
+    salary_note: не указывать в резюме, обсуждать на собеседовании
+    target_market: IT, конкретные вакансии пока неизвестны (универсальное резюме)
+  resume_priority_stack:
+    primary:
+    - Node.js
+    - NestJS
+    - TypeScript
+    - PostgreSQL
+    - MongoDB
+    - Elasticsearch
+    - Docker
+    - Kubernetes
+    - CI/CD
+    - Vue
+    secondary:
+    - GraphQL
+    - Redis
+    - Kafka
+    - RabbitMQ
+    - PHP
+    - Symfony
+    - Python
+experience:
+- id: cirus
+  tier: recent
+  company:
+    ru: Сайрус (Cirus)
+    en: Cirus
+    url: https://cirus-it.com/
+  position:
+    ru: Backend TeamLead
+    en: Backend Team Lead
+  location: Симферополь
+  start: 2022-10
+  end: null
+  current: true
+  summary: 'Тимлид бэкенда: платформа умного дома / управления жилым комплексом для девелопера Greenwood
+    (от 2 домов до 13 комплексов, ~5 000 квартир); интернет-магазин автозапчастей «Автовсё» (~100 000
+    наименований); система приёма и обработки заявок для ЖК (абонентская база ~50 000 квартир).'
+  highlights:
+  - 'Платформа умного дома / управления жилым комплексом: выросла с 2 домов в одном комплексе до 13 комплексов
+    (~5 000 квартир); интеграция инженерного и слаботочного оборудования, система управления парковками
+    и паркингами, интеграция с бухгалтерией застройщика Greenwood.'
+  - 'Интернет-магазин автозапчастей «Автовсё»: товарная база ~100 000 наименований (Node.js, NestJS, Vue,
+    Docker Swarm, Elasticsearch, CI/CD).'
+  - 'Система приёма и обработки заявок для жилого комплекса (отдельный проект): внедрение и доработка
+    на базе Zammad, интеграция с АТС, автоматическая регистрация заявок и система управления оповещениями
+    с голосовым сообщением до подъёма трубки (например, о ремонтных работах и отключении горячей воды);
+    абонентская база ~50 000 квартир.'
+  - 'Полный цикл работы над продуктами: общение с клиентами и выявление требований и процессов → проектирование
+    архитектуры и решений → разработка → развёртывание в облачной инфраструктуре → мониторинг и поддержка
+    пользователей.'
+  - 'Стек: Node.js, NestJS, Vue, Kubernetes, Docker Swarm, Elasticsearch, CI/CD.'
+  stack:
+  - Node.js
+  - NestJS
+  - Vue
+  - Kubernetes
+  - Docker Swarm
+  - Elasticsearch
+  - CI/CD
+  - Zammad
+  - АТС
+  - LLM
+  - TTS
+  needs_clarification:
+  - Размер команды и формальная зона ответственности тимлида (найм, планирование, менторство, code review).
+  - Даты начала проектов и роль в каждом из них; стек «Автовсё» отдельно от Greenwood.
+- id: atlas
+  tier: recent
+  company:
+    ru: Atlas
+    en: Atlas
+    url: https://atlasbus.by/
+  position:
+    ru: Системный аналитик
+    en: System Analyst
+  location: Минск (уточнить формат работы)
+  start: 2022-10
+  end: 2023-10
+  current: false
+  summary: 'Автоматизация call-центра и система информационного обмена с МВД Беларуси для сервиса пассажирских
+    перевозок.
+
+    '
+  highlights:
+  - 'Автоматизация call-центра: внедрение системы сбора и анализа обращений пассажиров с интеграцией с
+    телефонией.'
+  - Разработка и внедрение системы информационного обмена с МВД Беларуси для оперативного обмена информацией
+    и мониторинга пассажиропотока.
+  stack: []
+  needs_clarification:
+  - Стек и инструменты (например, телефония, интеграции, БД).
+  - 'Была ли это работа по совместительству параллельно с Cirus (даты пересекаются: окт. 2022 — окт. 2023).'
+  - Формат работы и результаты проекта.
+  parallel: true
+  parallel_note: параллельный проект/контракт, Cirus — основная работа
+- id: potok_digital
+  tier: recent
+  company:
+    ru: ООО «Поток-Диджитал» (Potok-Digital)
+    en: Potok-Digital ltd.
+    url: https://www.potok.digital/
+  position:
+    ru: Senior Full Stack JS Developer
+    en: Senior Full Stack JS Developer
+  location: Москва (уточнить формат работы)
+  start: 2021-11
+  end: 2022-09
+  current: false
+  summary: 'Инвестиционная платформа: поддержка и развитие монолитного Node.js-приложения кредитного функционала,
+    перевод легаси на TypeScript, фронтенд на Vue.
+
+    '
+  highlights:
+  - Поддержка монолитного Node.js-приложения, отвечающего за кредитный функционал инвестиционной платформы
+    (команда 6 человек).
+  - Перевод легаси-кода с JavaScript на TypeScript, разработка и внедрение новых фич, актуализация старых
+    и написание новых тестов.
+  - Реализация связанных фронтовых задач на Vue для сокращения времени доставки функционала в продакшн.
+  - Автотесты (Jest), code review, CI/CD, Docker Swarm, двухнедельные спринты.
+  stack:
+  - Node.js
+  - TypeScript
+  - Vue
+  - Koa
+  - PostgreSQL
+  - Kafka
+  - Docker
+  - Kubernetes
+  - Jest
+  - CI/CD
+  needs_clarification:
+  - Команда 6 человек указана в cv_projects.json — подтвердить, кто входил.
+  - 'Уточнить вклад: рефакторинг, фичи, покрытие тестами (доля/метрики, если есть).'
+- id: sollers
+  tier: recent
+  company:
+    ru: ООО «Соллерс-Технологии» (Sollers Technology)
+    en: Sollers Technology ltd.
+    url: https://www.sollers-auto.com/
+  position:
+    ru: Senior Full Stack Developer
+    en: Senior Full Stack Developer
+  location: Москва (уточнить формат работы)
+  start: 2020-08
+  end: 2021-11
+  current: false
+  summary: 'B2B/B2C-платформа лизинга автомобилей для дилерских центров: расчёт тарифов, обмен сообщениями,
+    интеграция с Java-бэкендом и Camunda.
+
+    '
+  highlights:
+  - Разработал сервис расчёта тарифа и графика платежей для лизинга (Node.js / Vue / PostgreSQL).
+  - Разработал модуль обмена сообщениями между отделами поддержки дилеров и конечными пользователями (Node.js
+    / Socket.io / PostgreSQL).
+  - Интеграция с Java-бэкендом через REST и пайплайны Camunda; участие в разработке BPMN-схем и их внедрении.
+  - Частично фронтенд на Vue; работа в Agile, CI/CD, Kubernetes/Helm.
+  stack:
+  - Node.js
+  - Express
+  - Vue
+  - Socket.io
+  - PostgreSQL
+  - REST
+  - Camunda
+  - Kubernetes
+  - Helm
+  - CI/CD
+  - RxJS
+  - Ramda
+  needs_clarification:
+  - Бизнес-эффект сервиса расчёта тарифа (объём расчётов, сроки, заменял ли ручной процесс).
+  - Уточнить, был ли проект на Kubernetes или Helm только в части окружения.
+- id: black_horse_team
+  tier: recent
+  company:
+    ru: Black Horse Team
+    en: Black Horse Team
+    url: https://blackhorseteam.com/
+  position:
+    ru: Senior Full Stack Developer
+    en: Senior Full Stack Developer
+  location: Симферополь
+  start: 2018-08
+  end: 2022-04
+  current: false
+  summary: 'Веб-разработка полного цикла: более пяти проектов — от рефакторинга и доработки до разработки
+    с нуля, включая видеохостинг, стриминг, IoT-мониторинг и интеграции с оборудованием.
+
+    '
+  highlights:
+  - 'Реализовано более пяти проектов разной сложности: тематический видеохостинг MagicFlix, мобильная
+    стриминговая платформа Rhino, сервис пакетной видеообработки Media Morph, система удалённого мониторинга
+    принтеров (IoT), реферальная платформа Novi, единый API управления оборудованием разных производителей.'
+  - В резюме также упоминается 3D-конструктор мебели (в каталоге проектов отсутствует — восстановить описание).
+  - 'Полный цикл: от выяснения бизнес-целей и проектирования архитектуры до разбиения на итерации и задачи,
+    разработки, ручного и автоматического тестирования.'
+  - Разделение архитектурного ревью и код-ревью на уровне задач, статический анализ кода и жёсткий линтер,
+    Scrum, CI/CD.
+  stack:
+  - Node.js
+  - PHP
+  - Laravel
+  - React
+  - Redux
+  - Vue
+  - PostgreSQL
+  - MongoDB
+  - MySQL
+  - Redis
+  - Docker
+  - AWS (S3, Lambda, EC2)
+  - RabbitMQ
+  - Socket.io
+  - Hasura
+  - GraphQL
+  - ffmpeg
+  - Sentry
+  - Grafana
+  - Prometheus
+  needs_clarification:
+  - Периоды пересекаются со SpeedAndFunctions (2018–2020), Sollers (2020–2021) и Potok (2021–2022) — уточнить,
+    что было основным местом работы, а что параллельными проектами/контрактами.
+  - Добавить роль в каждом ключевом проекте и измеримые результаты (пользователи, нагрузка, сроки, экономия).
+  parallel: true
+  parallel_note: параллельно SpeedAndFunctions (2018–2020), затем Sollers и Potok
+- id: speed_and_functions
+  tier: earlier
+  company:
+    ru: SpeedAndFunctions
+    en: SpeedAndFunctions
+    url: https://speedandfunction.com/
+  position:
+    ru: Senior Full Stack Developer
+    en: Senior Full Stack Developer
+  location: Калифорния, США (удалённо)
+  start: 2013-08
+  end: 2020-11
+  current: false
+  summary: 'Более 20 проектов на стеках LAMP и MEAN; наставничество, архитектура, code review, внедрение
+    корпоративного статического анализа кода.
+
+    '
+  highlights:
+  - Участие в 20+ проектах на стеках LAMP и MEAN (и других технологиях).
+  - Наставничество и обучение младших JavaScript-разработчиков.
+  - 'Участие в Agile-процессах: Daily Scrum, Backlog Grooming, Sprint Planning, Sprint Review, Retrospectives,
+    Planning Poker.'
+  - Проектирование архитектуры и code review; внедрил практику статического анализа качества кода и закрепил
+    её как корпоративное правило.
+  - 'Взаимодействие с нетехническими стейкхолдерами: владельцы проектов, менеджеры, бизнес-аналитики,
+    аккаунт-менеджеры, UI/UX-дизайнеры.'
+  - Оптимизация процесса работы с претензиями в компании.
+  stack:
+  - PHP
+  - Node.js
+  - JavaScript
+  - TypeScript
+  - Angular
+  - React
+  - D3
+  - MongoDB
+  - MySQL
+  - Redis
+  - Python/Django
+  - Docker
+  - AWS
+  needs_clarification:
+  - '20+ проектов — из них крупные: Bstow, SafetyTag, ProctorU, United Airline Simulator, Dlux, Frogio
+    и др. (см. projects.yaml). Выбрать 3–4 для резюме.'
+  - Даты пересекаются с Black Horse Team (2018–2020) — уточнить формат совмещения.
+- id: ameria
+  tier: earlier
+  company:
+    ru: Ameria GmbH
+    en: Ameria GmbH
+    url: https://www.ameria.de/
+  position:
+    ru: Backend Developer
+    en: Backend Developer
+  location: Гейдельберг, Германия
+  start: 2011-09
+  end: 2013-01
+  current: false
+  summary: 'Внутрикорпоративные продукты на TYPO3 и система бронирования парковочных мест для аэропорта
+    Франкфурта.
+
+    '
+  highlights:
+  - Работа над внутрикорпоративными клиентскими продуктами на базе CMS TYPO3 (Германия).
+  - Проект системы бронирования парковочных мест для автостоянок аэропорта Франкфурта (PHP / Symfony /
+    MySQL / SOAP / PHPUnit / Jenkins).
+  stack:
+  - PHP
+  - Symfony
+  - TYPO3
+  - MySQL
+  - SOAP
+  - PHPUnit
+  - Jenkins
+  needs_clarification:
+  - Язык интерфейса и команды в Германии (немецкий/английский); уточнить, если важно для позиционирования.
+- id: newvision
+  tier: earlier
+  company:
+    ru: NewVision
+    en: NewVision
+    url: null
+  position:
+    ru: Full Stack Developer
+    en: Full Stack Developer
+  location: Симферополь
+  start: 2008-10
+  end: 2011-09
+  current: false
+  summary: 'SEO-ориентированные стартапы: MVC-приложения на LAMP/OOP/TDD, внедрение Agile и парного программирования.
+
+    '
+  highlights:
+  - Архитектура и разработка MVC-приложений с использованием ООП и TDD на стеке LAMP.
+  - Ревью дизайна и кода для соблюдения лучших практик и высокого качества продукта.
+  - 'Эксперименты с Agile-практиками: приглашение Agile-коуча и успешное внедрение подхода в рабочие процессы;
+    парное программирование для передачи знаний.'
+  - 'Проекты: биржа интернет-трафика, набор SEO-инструментов, маркетинговый сервис Forumok, сервис обработки
+    видео, детектор накрутки трафика.'
+  stack:
+  - PHP
+  - Symfony
+  - MySQL
+  - Redis
+  - MongoDB
+  - JavaScript
+  - jQuery
+  - ffmpeg
+  - bash
+  - Mercurial
+  - SVN
+  needs_clarification:
+  - Уточнить достижения по конкретным проектам (NewVision упоминается в старом резюме 2013 г.).
+- id: qp_crimea
+  tier: earlier
+  company:
+    ru: КуПи Крым (QP Crimea)
+    en: QP Crimea
+    url: null
+  position:
+    ru: Соучредитель, ИТ-директор
+    en: Co-Founder, IT Director
+  location: Симферополь
+  start: 2007-10
+  end: 2008-09
+  current: false
+  summary: 'FMCG-дистрибуция: операционная стратегия, бизнес-процессы и системы дистрибуции, склад, логистика,
+    аналитика.
+
+    '
+  highlights:
+  - 'Разработка и внедрение операционной стратегии, бизнес-процессов и систем для дистрибуции: обработка
+    заказов, склад, управление запасами, логистика и транспорт.'
+  - 'Внедрение аналитических инструментов и систем на основе оперативных данных: мониторинг операций,
+    выявление неэффективностей, оптимизация.'
+  - Автоматизация взаимоотношений с поставщиками и товарного кредитования клиентов.
+  stack: []
+  needs_clarification:
+  - Даты пересекаются с B&G (2005–2008) — уточнить статус и основной род занятий в этот период.
+  parallel: true
+  parallel_note: параллельно B&G
+- id: bg_group
+  tier: legacy
+  company:
+    ru: B&G (оптовая торговля, логистика, сеть филиалов и розничных магазинов)
+    en: B&G Group
+    url: null
+  position:
+    ru: Отдел развития бизнеса (разработка и автоматизация)
+    en: Business Development / Software Developer
+  location: Крым
+  start: 2005-07
+  end: 2008-10
+  current: false
+  summary: 'Оптимизация бизнес-процессов торгового предприятия и разработка систем учёта.
+
+    '
+  highlights:
+  - Оптимизация бизнес-процессов предприятия, разработка и сопровождение систем учёта, консолидация первичных
+    документов и отчётности, проектирование архитектуры.
+  - 'Открытие новых филиалов: запуск системы, обучение персонала.'
+  - Разработал и внедрил систему визуальной оптимизации маршрутов доставки и загрузки автотранспорта.
+  stack:
+  - 1С
+  - SQL
+  - PHP
+  - Flex
+  - ActionScript 3
+  - HTML
+  - JavaScript
+  - GIS
+  needs_clarification:
+  - Пересечение по датам с QP Crimea (2007–2008) и блоком «Before web development 1994–2007».
+- id: koktebel
+  tier: legacy
+  company:
+    ru: Винзавод «Коктебель»
+    en: Koktebel Winery
+  position:
+    ru: Разработчик / внедрение 1С
+    en: Software Developer (1C)
+  location: Коктебель
+  start: 2004-03
+  end: 2005-06
+  current: false
+  summary: Внедрение системы управления производством и электронного документооборота на винзаводе.
+  highlights:
+  - Запуск и внедрение системы управления производством и электронного документооборота, доработка и сопровождение,
+    интеграция с бухгалтерским учётом, обучение персонала.
+  stack:
+  - 1С
+  - SQL
+  needs_clarification:
+  - В cv_projects.json период 2004-05 — 2005-02; в резюме 2013 — 03.2004–06.2005. Уточнить точные даты.
+- id: palas
+  tier: legacy
+  company:
+    ru: Компания «Палас» (сеть супермаркетов)
+    en: Palas retail chain
+  position:
+    ru: Разработчик 1С
+    en: 1C Developer
+  location: Крым
+  start: 2003-01
+  end: 2004-03
+  current: false
+  summary: Доработка и сопровождение системы учёта розничной сети.
+  highlights:
+  - Доработка и сопровождение системы учёта в сфере розничной торговли для сети супермаркетов.
+  stack:
+  - 1С
+  - MSSQL
+  needs_clarification: []
+- id: pioner
+  tier: legacy
+  company:
+    ru: Компания «Пионер»
+    en: Pioner Ltd.
+  position:
+    ru: Разработчик 1С
+    en: 1C Developer
+  location: Крым
+  start: 2002-04
+  end: 2003-01
+  current: false
+  summary: Адаптация ПО к бизнес-процессам оптовой торговли.
+  highlights:
+  - Разработка и адаптация ПО к особенностям бизнес-процессов предприятия в сфере оптовой торговли.
+  - Подключение новых филиалов к консолидированной системе торгового и бухгалтерского учёта.
+  - Интеграция фискального оборудования.
+  stack:
+  - 1С
+  - MSSQL
+  needs_clarification: []
+- id: skynet
+  tier: legacy
+  company:
+    ru: Интернет-кафе SkyNet
+    en: SkyNet Internet cafe
+  position:
+    ru: Системный администратор / разработчик
+    en: Sysadmin / Developer
+  location: Крым
+  start: 2001-07
+  end: 2002-04
+  current: false
+  summary: Администрирование сервера и система учёта интернет-трафика.
+  highlights:
+  - Администрирование сервера.
+  - 'Разработал систему централизованного учёта и управления интернет-трафиком (FreeBSD, bash, awk, sed,
+    ipfw): включение оплаченного времени, учёт трафика, печать чеков, статистика и отчёты за день/месяц.'
+  stack:
+  - FreeBSD
+  - bash
+  - awk
+  - sed
+  - ipfw
+  needs_clarification: []
+- id: oup_ukraine
+  tier: legacy
+  company:
+    ru: Представительство Oxford University Press в Украине
+    en: Oxford University Press representative office in Ukraine
+  position:
+    ru: IT-специалист / разработчик
+    en: IT Specialist / Developer
+  location: Украина
+  start: 1997-01
+  end: 2000-12
+  current: false
+  summary: IT, учёт, логистика и оптимизация бизнеса; внедрение 1С.
+  highlights:
+  - Внедрил систему 1С, что позволило в разы сократить время разработки по сравнению с продуктами на C++/Delphi.
+  - 'Проекты: программа учёта командировочных расходов (C), система приёма и обработки заказов и складского
+    учёта (1С).'
+  stack:
+  - 1С
+  - C++
+  - Delphi
+  - SVN
+  - CodeBase
+  - Turbo Vision
+  needs_clarification:
+  - Период пересекается с «Агровнедрением» (1997–2001) — уточнить, совмещал ли, или это одна и та же занятость.
+  note: По решению пользователя OUP и «Агровнедрение» — одна и та же занятость/проект; в резюме объединить.
+- id: agrovnedrenie
+  tier: legacy
+  company:
+    ru: Фирма «Агровнедрение»
+    en: Agrovnedrenie
+  position:
+    ru: Разработчик
+    en: Developer
+  location: Крым
+  start: 1997-02
+  end: 2001-07
+  current: false
+  summary: Автоматизация торгового предприятия.
+  highlights:
+  - Автоматизация небольшого торгового предприятия, складского и бухгалтерского учёта (C++, Delphi, 1С,
+    FreeBSD).
+  stack:
+  - C++
+  - Delphi
+  - 1С
+  - FreeBSD
+  needs_clarification:
+  - Соотношение с Oxford University Press (1997–2000) и проектом 1С Ozenbash (2001–2002).
+  note: По решению пользователя OUP и «Агровнедрение» — одна и та же занятость/проект; в резюме объединить.
+- id: rivc_health
+  tier: legacy
+  company:
+    ru: Республиканский информационно-вычислительный центр при Министерстве здравоохранения Крыма (отдел
+      АСУ)
+    en: Republican IT Center of the Crimean Ministry of Health
+  position:
+    ru: Оператор ПК → разработчик
+    en: PC Operator → Software Developer
+  location: Симферополь
+  start: 1994-09
+  end: 1997-02
+  current: false
+  summary: Разработка и внедрение системы учёта пострадавших от аварии на ЧАЭС, автоматизация учреждений
+    здравоохранения.
+  highlights:
+  - 'Разработал и внедрил систему учёта пострадавших от аварии на Чернобыльской АЭС: схема БД, рабочее
+    место оператора, еженедельная передача данных в Киев по UUPC и dial-up.'
+  - Разработал «Меню-раскладку» для расчёта меню и объёмов закупки продуктов в санаториях Минздрава Крыма
+    (1995–1997).
+  - Сопровождение и поддержка систем отдела статистики и бухгалтерского учёта; внедрение систем бухгалтерского
+    учёта в лечебных учреждениях Крыма (FoxPro/C++).
+  stack:
+  - C
+  - Turbo Vision
+  - CodeBase
+  - dBase
+  - FoxPro
+  - UUPC
+  - dial-up
+  needs_clarification: []
+skills:
+  languages:
+  - JavaScript
+  - TypeScript
+  - PHP
+  - Python
+  - Ruby
+  - Bash
+  - C/C++
+  - Delphi
+  - SQL
+  backend:
+  - Node.js
+  - NestJS
+  - Express
+  - Koa
+  - ActionHero
+  - Socket.io
+  - REST
+  - GraphQL
+  - Apollo Server
+  - Hasura
+  - SOAP
+  - Laravel
+  - CodeIgniter
+  - Symfony
+  - Yii
+  - Slim
+  - Django
+  - Flask
+  - Ruby on Rails
+  - Camunda (BPMN)
+  frontend:
+  - Vue
+  - React
+  - Redux
+  - Angular
+  - jQuery
+  - D3
+  - HTML
+  - CSS
+  - Less
+  - SCSS
+  - Bootstrap
+  - Tailwind CSS
+  - Pug
+  - Handlebars
+  - EJS
+  - Nunjucks
+  - Smarty
+  - Twig
+  - Mustache
+  - Backbone
+  - RxJS
+  databases:
+  - PostgreSQL
+  - MySQL
+  - MongoDB
+  - Redis
+  - Elasticsearch
+  - CouchDB
+  - MSSQL
+  - dBase
+  orm_and_data_tools:
+  - Sequelize
+  - Mongoose
+  - Knex
+  - Objection.js
+  - Waterline
+  - Hasura
+  messaging_and_streaming:
+  - Kafka
+  - RabbitMQ
+  - Socket.io
+  - ffmpeg
+  devops_and_cloud:
+  - Docker
+  - Docker Swarm
+  - Kubernetes
+  - Helm
+  - CI/CD
+  - Jenkins
+  - GitLab CI
+  - Nginx
+  - AWS (S3, Lambda, EC2)
+  - Google Cloud
+  - Yandex Cloud
+  - Grafana
+  - Prometheus
+  - Graylog
+  - Loki
+  - Sentry
+  testing:
+  - Jest
+  - Mocha
+  - Chai
+  - Frisby
+  - Cypress
+  - Protractor
+  - Cucumber
+  - PHPUnit
+  - TDD
+  - BDD
+  process_and_tools:
+  - Agile
+  - Scrum
+  - Kanban
+  - Code Review
+  - Mentoring
+  - Архитектура ПО
+  - Jira
+  - YouTrack
+  - Redmine
+  - Git
+  - GitLab
+  - SVN
+  - Mercurial
+  legacy_and_domain:
+  - 1С (разработка и внедрение)
+  - IoT / SNMP
+  - FreeBSD
+  - GIS (Leaflet, Mapbox)
+  - Интеграции платёжных и коммуникационных API (Stripe, Plaid, Twilio, Qiwi)
+  learning_2025_2026:
+    note: Пройденные курсы/сертификаты, не подтверждённый production-опыт
+    items:
+    - DeepSeek API и JavaScript/Express (CodeSignal, 2025)
+    - GraphQL и Apollo Server 4 с TypeScript (CodeSignal, 2025)
+    - Advanced Interview Prep for Senior Engineers in TypeScript (CodeSignal, 2025)
+    - 'TypeScript Map in Practice: Revision and Application — Advanced Coding Interview Preparation with
+      TypeScript (CodeSignal, 2026)'
+    - Introduction to NFTs (upGrad, 2026)
+education:
+- institution: Таврический национальный университет им. В. И. Вернадского
+  city: Симферополь
+  faculty: Экономический факультет, кафедра финансов и кредита
+  degree: Специалист
+  field: Финансы и кредит
+  start: 1997
+  end: 2002
+  note: В cv_projects.json ошибочно указано окончание 2001-06; в резюме 2013/2022/2025 — 1997–2002.
+certifications:
+- date: '2026-12-28'
+  issuer: CodeSignal
+  title: 'TypeScript Map in Practice: Revision and Application (Advanced Coding Interview Preparation
+    with TypeScript learning path)'
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/739
+  source: cert/certificate9.png (OCR)
+- date: '2025-11-30'
+  issuer: CodeSignal
+  title: Intro to GraphQL with Apollo Server 4 and TypeScript (learning path)
+  url: null
+  source: cert/certificate8.png (OCR)
+- date: '2025-11-30'
+  issuer: CodeSignal
+  title: Advanced GraphQL Data Patterns and Fetching
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/755
+  source: cert/certificate7.png (OCR)
+- date: '2025-11-14'
+  issuer: CodeSignal
+  title: GraphQL Mutations and Advanced Apollo Server
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/754
+  source: cert/certificate6.png (OCR)
+- date: '2025-11-06'
+  issuer: CodeSignal
+  title: Introduction to GraphQL and Apollo Server
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/753
+  source: cert/certificate5.png, *.webp (OCR)
+- date: '2025-10-24'
+  issuer: CodeSignal
+  title: Multidimensional Arrays and Their Traversal in TypeScript
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/736
+  source: cert/certificate4.png (OCR)
+- date: '2025-10-20'
+  issuer: CodeSignal
+  title: Building a Personal Tutor Service With DeepSeek and Express (Back-End and API Development)
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/1236
+  source: cert/certificate3.png, *.webp (OCR)
+- date: '2025-10-04'
+  issuer: CodeSignal
+  title: Advanced Interview Prep for Senior Engineers in TypeScript (learning path)
+  url: null
+  source: cert/certificate2.png (OCR)
+- date: '2025-09-24'
+  issuer: CodeSignal
+  title: Querying and Session Management with DeepSeek and JS
+  url: https://codesignal.com/learn/certificates/cmchjr73d001al404jmkg9dhj/courses/1234
+  source: cert/certificate.png (OCR)
+- date: '2026-06-07'
+  issuer: upGrad
+  title: Introduction to NFTs
+  url: null
+  source: cert/upgrad_nft.jpeg, Free Course Completion.pdf (OCR)
+- date: '2022-10-18'
+  issuer: freeCodeCamp
+  title: Data Visualization (D3)
+  url: https://www.freecodecamp.org/certification/andrewb76/data-visualization
+  source: cv_certificates.json; cert/2026-09-08_16-36.png
+- date: '2022-10-07'
+  issuer: freeCodeCamp
+  title: Legacy JavaScript Algorithms and Data Structures
+  url: https://freecodecamp.org/certification/andrewb76/javascript-algorithms-and-data-structures
+  source: cv_certificates.json; cert/2026-09-08_16-37.png
+- date: '2022-10-09'
+  issuer: freeCodeCamp
+  title: Front-End Development Libraries
+  url: https://freecodecamp.org/certification/andrewb76/front-end-development-libraries
+  source: cv_certificates.json; cert/2026-09-08_16-37_1.png
+- date: 2022-10
+  issuer: TestAutomationUniversity
+  title: Source Control for Test Automation with Git
+  url: https://testautomationu.applitools.com/certificate/?id=3957c319
+  source: cv_certificates.json
+- date: 2022-10
+  issuer: Mind Luster
+  title: Exploring Docker
+  url: https://www.mindluster.com/student/certificate/718402762
+  source: cv_certificates.json
+- date: 2018-05
+  issuer: Stepik / Институт биоинформатики
+  title: Программирование на Python
+  url: https://stepik.org/cert/107778
+  source: cv_certificates.json; cert/d462*.png
+- date: '2017-04-28'
+  issuer: freeCodeCamp
+  title: Legacy Front-End Developer Certification
+  url: https://www.freecodecamp.org/certification/andrewb76/legacy-front-end
+  source: cert/2026-09-08_16-35.png (OCR); cv_certificates.json
+- date: 2014-03
+  issuer: MongoDB University
+  title: 'M101JS: MongoDB for Node.js Developers'
+  url: https://university.mongodb.com/course_completion/906576af9f244bd0b90a28bd8c1a80b4/printable
+  source: cv_certificates.json
+open_questions:
+- Размер команды и формальная зона ответственности тимлида в Cirus (найм, планирование, менторство, code
+  review).
+- Цифры и достижения по Atlas, Potok, Sollers и Black Horse Team (пользователь дополнит позже).
+- Платформа профиля andrew-butov-80b70534 — в резюме не указывать, пока не подтверждена.
+- Дата рождения и фото — не указывать (best practice для IT-резюме); резюме 2025 скопировано в profile/.
+ai:
+  summary: Использую AI-ассистентов в разработке, ревью и автоматизации задач; внедрил LLM-модуль синтеза
+    речи (TTS) для голосовых оповещений в системе заявок (Zammad + АТС) в продакшене; есть практическая
+    подготовка по DeepSeek API (учебные проекты CodeSignal, 2025).
+  tools:
+  - AI-ассистенты в разработке (OpenCode и др.)
+  learning_projects:
+  - Building a Personal Tutor Service With DeepSeek and Express (CodeSignal, 20.10.2025)
+  - Querying and Session Management with DeepSeek and JS (CodeSignal, 24.09.2025)
+  production:
+  - 'Zammad + АТС: модуль преобразования текста в речь (TTS) с использованием LLM для озвучивания оповещений
+    на звонке абонента (Cirus)'
