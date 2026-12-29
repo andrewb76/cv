@@ -2663,8 +2663,8 @@
         "en": "Avtovsyo auto parts online store"
       },
       "description": {
-        "ru": "Интернет-магазин автозапчастей «Автовсё»: товарная база ~100 000 наименований (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD).",
-        "en": "Auto parts online store Avtovsyo: catalogue of ~100,000 items (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD)."
+        "ru": "Интернет-магазин автозапчастей «Автовсё»: товарная база ~100 000 наименований; обмен данными с 1С-базой построен на RabbitMQ (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, RabbitMQ, CI/CD).",
+        "en": "Auto parts online store Avtovsyo: catalogue of ~100,000 items; data exchange with the 1C database is built on RabbitMQ (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, RabbitMQ, CI/CD)."
       },
       "stack": [
         "nodejs",
@@ -2672,7 +2672,9 @@
         "vue",
         "docker-swarm",
         "elasticsearch",
-        "ci-cd"
+        "ci-cd",
+        "rabbitmq",
+        "1c"
       ],
       "from": "2022-10",
       "to": null,
@@ -2694,8 +2696,8 @@
         "en": "Residential complex management platform (Greenwood developer)"
       },
       "description": {
-        "ru": "Платформа умного дома / управления жилым комплексом для девелопера Greenwood: выросла с 2 домов в одном комплексе до 13 ЖК (~5 000 квартир). Интеграция инженерного и слаботочного оборудования, система управления парковками и паркингами, интеграция с бухгалтерией застройщика Greenwood.",
-        "en": "Smart home / residential complex management platform for the Greenwood developer: grew from 2 buildings in one complex to 13 residential complexes (~5,000 apartments). Integration of engineering and low-current equipment, parking management system and integration with Greenwood accounting."
+        "ru": "Платформа умного дома / управления жилым комплексом для девелопера Greenwood: выросла с 2 домов в одном комплексе до 13 ЖК (~5 000 квартир). Интеграция инженерного и слаботочного оборудования, система управления парковками и паркингами, интеграция с бухгалтерией застройщика Greenwood, АТС Asterisk и Ant Media.",
+        "en": "Smart home / residential complex management platform for the Greenwood developer: grew from 2 buildings in one complex to 13 residential complexes (~5,000 apartments). Integration of engineering and low-current equipment, parking management system, integration with Greenwood accounting, Asterisk PBX and Ant Media."
       },
       "stack": [
         "nodejs",
@@ -2704,7 +2706,9 @@
         "kubernetes",
         "docker-swarm",
         "elasticsearch",
-        "ci-cd"
+        "ci-cd",
+        "asterisk",
+        "antmediaAPI"
       ],
       "from": "2022-10",
       "to": null,
@@ -2806,7 +2810,7 @@
     "1c": {
       "tag": "1c",
       "label": "1С",
-      "count": 8,
+      "count": 9,
       "icon": "1c.svg"
     },
     "mongodb": {
@@ -2875,6 +2879,12 @@
       "count": 4,
       "icon": "postgresql.svg"
     },
+    "rabbitmq": {
+      "tag": "rabbitmq",
+      "label": "RabbitMQ",
+      "count": 4,
+      "icon": "rabbitmq.svg"
+    },
     "sentry": {
       "tag": "sentry",
       "label": "Sentry",
@@ -2935,12 +2945,6 @@
       "count": 3,
       "icon": "mssql.svg"
     },
-    "rabbitmq": {
-      "tag": "rabbitmq",
-      "label": "RabbitMQ",
-      "count": 3,
-      "icon": "rabbitmq.svg"
-    },
     "ramda": {
       "tag": "ramda",
       "label": "Ramda",
@@ -2982,6 +2986,12 @@
       "label": "Amazon S3",
       "count": 2,
       "icon": "amazons3.svg"
+    },
+    "antmediaAPI": {
+      "tag": "antmediaAPI",
+      "label": "Ant Media",
+      "count": 2,
+      "icon": "antmediaAPI.svg"
     },
     "apollographql": {
       "tag": "apollographql",
@@ -3163,17 +3173,17 @@
       "count": 1,
       "icon": "amazonec2API.svg"
     },
-    "antmediaAPI": {
-      "tag": "antmediaAPI",
-      "label": "Ant Media API",
-      "count": 1,
-      "icon": "antmediaAPI.svg"
-    },
     "apacheBenchmark": {
       "tag": "apacheBenchmark",
       "label": "Apache Benchmark",
       "count": 1,
       "icon": "apacheBenchmark.svg"
+    },
+    "asterisk": {
+      "tag": "asterisk",
+      "label": "Asterisk PBX",
+      "count": 1,
+      "icon": "asterisk.svg"
     },
     "backbone": {
       "tag": "backbone",

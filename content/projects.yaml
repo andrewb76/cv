@@ -1096,11 +1096,11 @@ projects:
   description_ru: 'Платформа умного дома / управления жилым комплексом для девелопера
     Greenwood: выросла с 2 домов в одном комплексе до 13 ЖК (~5 000 квартир). Интеграция
     инженерного и слаботочного оборудования, система управления парковками и паркингами,
-    интеграция с бухгалтерией застройщика Greenwood.'
+    интеграция с бухгалтерией застройщика Greenwood, АТС Asterisk и Ant Media.'
   description_en: 'Smart home / residential complex management platform for the Greenwood
     developer: grew from 2 buildings in one complex to 13 residential complexes (~5,000
     apartments). Integration of engineering and low-current equipment, parking management
-    system and integration with Greenwood accounting.'
+    system, integration with Greenwood accounting, Asterisk PBX and Ant Media.'
   stack:
   - nodejs
   - nestjs
@@ -1109,6 +1109,8 @@ projects:
   - docker-swarm
   - elasticsearch
   - ci-cd
+  - asterisk
+  - antmediaAPI
   from: 2022-10
   to: null
   url: null
@@ -1119,9 +1121,11 @@ projects:
   title_ru: Магазин автозапчастей «Автовсё»
   title_en: Avtovsyo auto parts online store
   description_ru: 'Интернет-магазин автозапчастей «Автовсё»: товарная база ~100 000
-    наименований (Node.js, NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD).'
-  description_en: 'Auto parts online store Avtovsyo: catalogue of ~100,000 items (Node.js,
-    NestJS, Vue, Docker Swarm, Elasticsearch, CI/CD).'
+    наименований; обмен данными с 1С-базой построен на RabbitMQ (Node.js, NestJS,
+    Vue, Docker Swarm, Elasticsearch, RabbitMQ, CI/CD).'
+  description_en: 'Auto parts online store Avtovsyo: catalogue of ~100,000 items;
+    data exchange with the 1C database is built on RabbitMQ (Node.js, NestJS, Vue,
+    Docker Swarm, Elasticsearch, RabbitMQ, CI/CD).'
   stack:
   - nodejs
   - nestjs
@@ -1129,6 +1133,8 @@ projects:
   - docker-swarm
   - elasticsearch
   - ci-cd
+  - rabbitmq
+  - 1c
   from: 2022-10
   to: null
   url: null
